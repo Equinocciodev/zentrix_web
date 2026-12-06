@@ -14,7 +14,6 @@ Slogan: «Technology to work better». eqnio.com redirects to zentrix.company. S
 - [Zentrix Cloud](https://zentrix.company/en/cloud/): Infrastructure
 - [Zentrix Labs](https://zentrix.company/en/labs/): Research
 - [Zentrix Software](https://zentrix.company/en/software/): Odoo® implementation
-- [Traza](https://traza.technology): A Zentrix® product (own site)
 
 ## Solutions
 

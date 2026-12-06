@@ -40,7 +40,6 @@
     ['logistics', / (logistics?|logistica|reparto|despachos?|delivery) /],
     ['cloud', / (cloud|nube|hosting) /],
     ['labs', / (labs?|laboratorio) /],
-    ['traza', / (traza|trazabilidad|traceability) /],
     ['software', / software /]
   ];
   var SOL = [
@@ -150,7 +149,6 @@
   var ICONO = { work: 'work', sales: 'sales', ai: 'ai', logistics: 'logistica', cloud: 'cloud', labs: 'labs', software: 'software' };
   function icono(r) {
     var s = r.replace(/^\/en\//, '/').split('/')[1] || '';
-    if (s === 'traza') return '/assets/img/logos/traza/traza_icono-64.webp';
     return ICONO[s] ? M + ICONO[s] + '_icono.svg' : '/favicon.svg';
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

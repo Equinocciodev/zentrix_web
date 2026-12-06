@@ -266,7 +266,6 @@
     if (u.protocol === 'tel:') return 'telefono';
     if (h === 'wa.me' || /(^|\.)whatsapp\.com$/.test(h)) return 'whatsapp';
     if (h === 'play.google.com' || h === 'apps.apple.com' || h === 'itunes.apple.com') return 'tienda';
-    if (h === 'traza.technology' || /\.traza\.technology$/.test(h)) return 'traza';
     if (u.host === location.host && (/\/(contacto|contact)(\/|\.html|$)/.test(u.pathname) || /^#(contacto|contact|demo)$/.test(u.hash))) return 'contacto';
     return null;
   }

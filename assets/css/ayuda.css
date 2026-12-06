@@ -44,8 +44,6 @@
 .ayuda-otro h3 { margin: 0 0 4px; font-size: 1.0625rem; }
 .ayuda-otro p { margin: 0 0 10px; color: var(--texto-2); font-size: .9375rem; }
 .ayuda-otro__cta { font-weight: 600; }
-.ayuda-traza { margin: 20px 0 0; color: var(--texto-2); }
-.ayuda-traza .externo { width: 14px; height: 14px; margin-left: 2px; vertical-align: -2px; }
 
 /* ── /legal/ ── */
 .legal-lista { list-style: none; margin: 0 0 32px; padding: 0 !important; display: grid; gap: 10px; }

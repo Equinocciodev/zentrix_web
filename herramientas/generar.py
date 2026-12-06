@@ -19,8 +19,8 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from sitio import (DOMINIO, MONO, TRAZA_URL, TRAZA_ICONO, PRODUCTOS, PARES, SOLUCIONES, SOL_TXT, SECTORES,  # noqa: E402
-                   T, L, par, idioma_de, es_capitulo_manual, svg_icono, esc, SVG_EXTERNO, SVG_WHATSAPP, SVG_GLOBO)
+from sitio import (DOMINIO, MONO, PRODUCTOS, PARES, SOLUCIONES, SOL_TXT, SECTORES,  # noqa: E402
+                   T, L, par, idioma_de, es_capitulo_manual, svg_icono, esc, SVG_WHATSAPP, SVG_GLOBO)
 import contenido as C  # noqa: E402
 import bloques as BQ  # noqa: E402
 import seo  # noqa: E402  — title, description y JSON-LD (último paso de cada página)
@@ -33,11 +33,11 @@ MULTI = (RAIZ / 'en' / 'index.html').exists()  # fase 3: el sitio completo en in
 SALIDA = {}  # ruta de fichero → contenido (páginas generadas)
 NAV_JS_V = 7
 SITIO_JS_V = 2       # sube al cambiar assets/js/sitio.js
-SITIO_CSS_V = 26     # sube al cambiar assets/css/sitio.css
+SITIO_CSS_V = 27     # sube al cambiar assets/css/sitio.css
 BUSCADOR_CSS_V = 4   # sube al cambiar assets/css/buscador.css
 MANUAL_CSS_V = 4     # sube al cambiar assets/css/manual-work.css o manual-sales.css
-BUSCADOR_JS_V = 5    # sube al cambiar assets/js/buscador.js
-ANALITICA_JS_V = 2   # sube al cambiar assets/js/analitica.js (aviso de cookies)
+BUSCADOR_JS_V = 6    # sube al cambiar assets/js/buscador.js
+ANALITICA_JS_V = 3   # sube al cambiar assets/js/analitica.js (aviso de cookies)
 
 # Inglés anterior a /en/: solo Zentrix Sales, en /sales/en/ (se usa mientras no haya MULTI)
 LEGADO_EN = {
@@ -74,7 +74,7 @@ def Lx(ruta_es, lang):
 
 # ── Cabecera: mega-menú ─────────────────────────────────────────────────────
 def icono_producto(clave, tam, lazy=True):
-    src = TRAZA_ICONO if clave == 'traza' else f'{MONO}/{clave}_icono.svg'
+    src = f'{MONO}/{clave}_icono.svg'
     carga = ' loading="lazy" decoding="async"' if lazy else ''
     return f'<img src="{src}" alt="" width="{tam}" height="{tam}"{carga}>'
 
@@ -116,8 +116,6 @@ def mega_productos(lang, actual):
         f'<ul class="mega-dest__suite">{suite}</ul>'
         f'<a class="mega-dest__cta" href="{Lx("/#familia", lang)}">{t["ver_productos"]} <span aria-hidden="true">→</span></a></div>')
     for i, (clave, href, nombre, d_es, d_en) in enumerate(PRODUCTOS):
-        if clave == 'traza':
-            continue
         cur = ' aria-current="page"' if actual == clave else ''
         linea = esc(d_en if en else d_es)
         items.append(f'<li style="--i:{i}"><a class="mega__item mega__item--prod" href="{Lx(href, lang)}" data-ver="p-{clave}"{cur}>'
@@ -128,13 +126,10 @@ def mega_productos(lang, actual):
             f'<img class="mega-dest__teja" src="{MONO}/{clave}_icono.svg" alt="" width="104" height="104" loading="lazy" decoding="async">'
             f'<p class="mega-dest__titulo">{nombre}</p><p class="mega-dest__linea">{linea}</p>'
             f'<a class="mega-dest__cta" href="{Lx(href, lang)}">{"Learn more" if en else "Conocer más"} <span aria-hidden="true">→</span></a></div>')
-    traza = (f'<a class="mega__item mega__item--asociada" href="{TRAZA_URL}" target="_blank" rel="noopener">'
-             f'{icono_producto("traza", 40)}<span><span class="mega__nombre">Traza{SVG_EXTERNO}<span class="sr">{t["externo"]}</span></span>'
-             f'<small>{"Traceability · a Zentrix® product" if en else "Trazabilidad · un producto de Zentrix®"}</small></span></a>')
     return (f'<div class="mega__panel"><div class="envoltura mega-reja">'
             f'<div class="mega-reja__lista"><p class="mega__titulo">{t["suite_zentrix"]}</p>'
             f'<ul class="mega__lista mega__lista--2 mega__lista--escalonada">{"".join(items)}</ul>'
-            f'<p class="mega__titulo mega__titulo--sep">{t["marca_asociada"]}</p>{traza}</div>'
+            f'</div>'
             f'<div class="mega-dest">{"".join(destacados)}</div>'
             f'</div></div>')
 
@@ -267,11 +262,7 @@ def pie(ruta):
     t = T[lang]
     prods = []
     for clave, href, nombre, *_ in PRODUCTOS:
-        if clave == 'traza':
-            prods.append(f'<li><a href="{href}" target="_blank" rel="noopener">{icono_producto(clave, 20)}'
-                         f'<span>{nombre}{SVG_EXTERNO}<span class="sr">{t["externo"]}</span></span></a></li>')
-        else:
-            prods.append(f'<li><a href="{Lx(href, lang)}">{icono_producto(clave, 20)}<span>{nombre}</span></a></li>')
+        prods.append(f'<li><a href="{Lx(href, lang)}">{icono_producto(clave, 20)}<span>{nombre}</span></a></li>')
     empresa = [(Lx('/soluciones/', lang), t['soluciones']), (Lx('/clientes/', lang), t['clientes']),
                (Lx('/nosotros/', lang), t['nosotros']), (Lx('/contacto/', lang), t['contacto'])]
     recursos = [(Lx('/recursos/', lang), t['centro'], ''), (Lx('/work/docs/', lang), t['manual_work'], ''),
@@ -1213,6 +1204,44 @@ def pagina_redireccion(vieja, nueva):
 '''
 
 
+# Páginas retiradas en mantenimiento (Traza, pedido del dueño, 06-12-2026): una página mínima con
+# `noindex, nofollow`, sin cabecera, pie ni hreflang, fuera de PARES, del sitemap y del buscador.
+MANTENIMIENTO = ('/traza/', '/en/traza/')
+
+
+def pagina_mantenimiento(ruta):
+    en = ruta.startswith('/en/')
+    inicio = '/en/' if en else '/'
+    titulo = 'Page under maintenance' if en else 'Página en mantenimiento'
+    texto = ('This page is under maintenance.' if en else 'Esta página está en mantenimiento.')
+    volver = 'Back to the home page' if en else 'Volver a la portada'
+    return f'''<!doctype html>
+<html lang="{"en" if en else "es"}" data-mantenimiento>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{titulo} | Zentrix</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>body{{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.5 system-ui,-apple-system,sans-serif;background:#F5F7FA;color:#090D12;padding:16px;box-sizing:border-box;text-align:center}}h1{{font-size:1.75rem;margin:0 0 8px}}a{{color:#244DFF;font-weight:600}}</style>
+</head>
+<body>
+  <main>
+    <h1>{titulo}</h1>
+    <p>{texto}</p>
+    <p><a href="{inicio}">{volver}</a></p>
+  </main>
+</body>
+</html>
+'''
+
+
+def es_fija(s):
+    """Páginas que el generador no toca (ni cabecera, ni pie, ni SEO): redirecciones y mantenimiento."""
+    return 'http-equiv="refresh"' in s or ' data-mantenimiento>' in s
+
+
 def fichero_de(ruta):
     rel = ruta.lstrip('/')
     if ruta.endswith('/'):
@@ -1389,7 +1418,7 @@ Así `eqnio.com/<ruta>` llega a `zentrix.company/<ruta>`, y las páginas de arri
 # /en/. Por eso la 404 española lleva dentro, en un <template>, la cabecera, el <main> y
 # el pie en inglés, y un script en línea los cambia antes de pintar si la ruta empieza
 # por /en/ (ver e404_bilingue). /en/404.html es la misma página, ya en inglés.
-E404_JS_V = 1
+E404_JS_V = 2
 E404_CSS_V = 1
 E404_TXT = {
     'es': {
@@ -1479,10 +1508,7 @@ def pag_404(lang):
     piezas = []
     for clave, r_es, nombre, d_es, d_en in PRODUCTOS:
         desc = d_en if lang == 'en' else d_es
-        externo = clave == 'traza'
-        href = TRAZA_URL if externo else Lx(r_es, lang)
-        extra = (f' target="_blank" rel="noopener"' if externo else '')
-        marca = (f'{SVG_EXTERNO}<span class="sr">{T[lang]["externo"]}</span>' if externo else '')
+        href = Lx(r_es, lang)
         sub = ''
         prota = clave in ('work', 'sales', 'check')
         if prota:
@@ -1492,7 +1518,7 @@ def pag_404(lang):
         piezas.append(
             f'<li class="e404-pieza-suite{" e404-pieza-suite--prota" if prota else ""}" style="--n:{len(piezas)}">'
             f'{icono_producto(clave, 56 if prota else 44)}'
-            f'<span class="e404-pieza-suite__txt"><a class="e404-pieza-suite__enlace" href="{href}"{extra}>{nombre}{marca}</a>'
+            f'<span class="e404-pieza-suite__txt"><a class="e404-pieza-suite__enlace" href="{href}">{nombre}</a>'
             f'<span class="e404-pieza-suite__desc">{desc}</span></span>{flecha}{sub}<span class="bq-barra" aria-hidden="true"></span></li>')
     accion = Lx('/', lang)
     cuerpo = f'''<section class="oscuro e404">
@@ -1656,6 +1682,8 @@ def generar():
             SALIDA[fichero_de(r)] = s
     for vieja, nueva, *_ in REDIRECCIONES:
         SALIDA[fichero_de(vieja)] = pagina_redireccion(vieja, nueva)
+    for r in MANTENIMIENTO:
+        SALIDA[fichero_de(r)] = pagina_mantenimiento(r)
     for lang in langs:
         r, s = pag_404(lang)
         SALIDA[fichero_de(r)] = s
@@ -1675,7 +1703,7 @@ def main():
                 f.write_text(contenido, encoding='utf-8')
 
     # 1) páginas generadas
-    procesadas = {f: (procesar(s, ruta_de(f)) if 'http-equiv="refresh"' not in s else s) for f, s in SALIDA.items()}
+    procesadas = {f: (s if es_fija(s) else procesar(s, ruta_de(f))) for f, s in SALIDA.items()}
     if MULTI:
         f404 = fichero_de('/404.html')
         procesadas[f404] = e404_bilingue(procesadas[f404], procesadas[fichero_de('/en/404.html')])
@@ -1687,7 +1715,7 @@ def main():
         if any(p.startswith('.') or p == 'herramientas' for p in f.relative_to(RAIZ).parts):
             continue
         s = SALIDA.get(f) or f.read_text(encoding='utf-8')
-        if 'http-equiv="refresh"' in s:
+        if es_fija(s):
             if f not in SALIDA:
                 escribir(f, seguridad(s))
             continue
@@ -1722,7 +1750,7 @@ def main():
 def renderizar():
     """{fichero: HTML final} de todas las páginas, tal como las dejaría `main()` (sin escribir nada)."""
     generar()
-    out = {f: (procesar(s, ruta_de(f)) if 'http-equiv="refresh"' not in s else s) for f, s in SALIDA.items()}
+    out = {f: (s if es_fija(s) else procesar(s, ruta_de(f))) for f, s in SALIDA.items()}
     if MULTI:
         f404 = fichero_de('/404.html')
         out[f404] = e404_bilingue(out[f404], out[fichero_de('/en/404.html')])
@@ -1730,7 +1758,7 @@ def renderizar():
         if f in out or any(p.startswith('.') or p == 'herramientas' for p in f.relative_to(RAIZ).parts):
             continue
         s = f.read_text(encoding='utf-8')
-        out[f] = s if 'http-equiv="refresh"' in s else procesar(s, ruta_de(f))
+        out[f] = s if es_fija(s) else procesar(s, ruta_de(f))
     return {f: seguridad(s) for f, s in out.items()}
 
 
@@ -1756,7 +1784,7 @@ def pares():
     contenido = {}
     for f, s in paginas.items():
         r = ruta_de(f)
-        if 'http-equiv="refresh"' in s or r.endswith('404.html'):
+        if es_fija(s) or r.endswith('404.html'):
             continue
         contenido[r] = s
     huerfanas, errores, ok = [], [], []

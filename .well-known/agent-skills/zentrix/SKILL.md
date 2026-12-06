@@ -30,7 +30,6 @@ The whole site is in Spanish and English: Spanish at the root, English under `ht
 - **Zentrix Cloud**: Infrastructure. https://zentrix.company/cloud/
 - **Zentrix Labs**: Research. https://zentrix.company/labs/
 - **Zentrix Software**: Odoo® implementation. https://zentrix.company/software/
-- **Traza**: A Zentrix® product. https://traza.technology
 
 User documentation: Zentrix Work at https://zentrix.company/work/docs/, Zentrix Sales at https://zentrix.company/sales/docs/ and Zentrix Check at https://zentrix.company/check/docs/ (English: https://zentrix.company/en/work/docs/, https://zentrix.company/en/sales/docs/ and https://zentrix.company/en/check/docs/).
 Support center for every app, including how to delete a Zentrix Work, Zentrix Sales or Zentrix Check account:

@@ -32,7 +32,7 @@ from html.parser import HTMLParser
 PRODUCCION = 'https://zentrix.company'
 AGENTE = 'zentrix-verificar-seo/1.0'
 REDIRECCIONES = ['/logistica/']
-SOLUCIONES = ['/ai/', '/cloud/', '/labs/', '/logistics/', '/software/', '/traza/']
+SOLUCIONES = ['/ai/', '/cloud/', '/labs/', '/logistics/', '/software/']
 DIRECCIONES = set()  # PostalAddress de Organization vistas en el JSON-LD
 APPS = ['/work/', '/sales/', '/sales/en/', '/en/work/', '/en/sales/', '/check/', '/en/check/']
 
