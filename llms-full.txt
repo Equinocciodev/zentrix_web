@@ -4,9 +4,9 @@
 
 Datos clave:
 - Productos en producción: Zentrix Work (app Android del equipo de tienda) y Zentrix Sales (app de fuerza de ventas para Android y iPhone, integración nativa con Odoo® 17, 18 y 19).
-- Divisiones: Zentrix AI, Zentrix Logistics (próximamente), Zentrix Cloud, Zentrix Labs y Zentrix Software (implementación de Odoo®). Traza es un producto de Zentrix con sitio propio: [traza.technology](https://traza.technology)
+- Divisiones: Zentrix AI, Zentrix Logistics (próximamente), Zentrix Cloud, Zentrix Labs y Zentrix Software (implementación de Odoo®).
 - Contacto: [hola@zentrix.company](mailto:hola@zentrix.company) (general y Zentrix Sales), [soporte@zentrix.company](mailto:soporte@zentrix.company) (soporte y Zentrix Work), teléfono y [WhatsApp +58 412-346 9712](https://wa.me/584123469712). Responde una persona, en español, en menos de un día hábil.
-- La marca se escribe «Zentrix», «Zentrix Work», «Zentrix Sales», «Zentrix AI», «Zentrix Logistics», «Zentrix Cloud», «Zentrix Labs», «Zentrix Software» y «Traza».
+- La marca se escribe «Zentrix», «Zentrix Work», «Zentrix Sales», «Zentrix AI», «Zentrix Logistics», «Zentrix Cloud», «Zentrix Labs» y «Zentrix Software».
 
 Índice breve: [llms.txt](https://zentrix.company/llms.txt)
 
@@ -21,7 +21,7 @@ Grupo Leiros y GUUAO usan las apps de Zentrix cada día en distribución y comer
 
 Clientes
 
-### Operaciones reales, todos los días.
+### Operaciones reales, todos los días
 
 Nuestras apps nacieron dentro de operaciones de distribución y comercio en Venezuela, y ahí trabajan cada día: en la tienda, en la calle y en la oficina.
 
@@ -29,7 +29,7 @@ Ver los casos [Hablemos](https://zentrix.company/contacto/)
 
 Casos
 
-### Dónde trabaja Zentrix.
+### Dónde trabaja Zentrix
 
 Dos empresas, un mismo objetivo: saber qué pasa en la operación y actuar a tiempo.
 
@@ -50,7 +50,7 @@ GUUAO LLC publica Zentrix Work y Zentrix Sales en las tiendas de aplicaciones. Z
 
 Partners y aliados
 
-### Empresas que trabajan a nuestro lado.
+### Empresas que trabajan a nuestro lado
 
 Marcas e instituciones con las que construimos, operamos y crecemos, en Venezuela y fuera de ella.
 
@@ -111,7 +111,7 @@ Escribe a hola@zentrix.company por proyectos y demostraciones, a soporte@zentrix
 
 Contacto
 
-### Una conversación, no un formulario.
+### Una conversación, no un formulario
 
 Escríbenos por un proyecto, una demostración o una duda. Te responde una persona del equipo en menos de un día hábil, en español o en inglés.
 
@@ -136,7 +136,7 @@ Para entrevistas, notas y material de marca.
 
 Canales
 
-### Elige cómo prefieres escribirnos.
+### Elige cómo prefieres escribirnos
 
 Te responde una persona, en español, en menos de un día hábil.
 
@@ -178,7 +178,7 @@ Tecnología para trabajar mejor: apps para tu equipo de tienda y tu fuerza de ve
 
 Software + inteligencia + operación
 
-### Tecnología para trabajar mejor.
+### Tecnología para trabajar mejor
 
 En Zentrix convertimos los procesos de tu empresa en herramientas sencillas: apps que tu equipo usa en la tienda y en la calle, conectadas con tu sistema de gestión, para que sepas qué pasa y puedas decidir a tiempo.
 
@@ -187,9 +187,9 @@ Hablemos
 
 La familia Zentrix
 
-### La marca madre firma. El apellido identifica.
+### La marca madre firma. El apellido identifica
 
-Cada solución de Zentrix lleva su monograma: dos letras en minúscula y la barra con el corte diagonal de la z. Así reconoces cada producto en el teléfono, en la oficina y en la calle. Traza, un producto de Zentrix® con sitio propio, conserva su símbolo.
+Cada solución de Zentrix lleva su monograma: dos letras en minúscula y la barra con el corte diagonal de la z. Así reconoces cada producto en el teléfono, en la oficina y en la calle.
 
 Ver todas las soluciones
 
@@ -209,20 +209,18 @@ Ver todas las soluciones
 
 - [Zentrix Software](https://zentrix.company/software/)
 
-- [Traza ® (se abre en otra pestaña) un producto de Zentrix®](https://traza.technology)
-
 Zentrix en cifras
 
-### Lo que ya está funcionando.
+### Lo que ya está funcionando
 
 - 2apps en producción: Zentrix Work y Zentrix Sales
-- 9productos en la suite: Zentrix Work, Sales, Check, AI, Logistics, Cloud, Labs, Software y Traza
+- 8productos en la suite: Zentrix Work, Sales, Check, AI, Logistics, Cloud, Labs y Software
 - 12sistemas de gestión con los que conectamos Zentrix Sales
 - 5pasos, de entender tu proceso a mejorarlo contigo
 
 Partners y aliados
 
-### Empresas que trabajan a nuestro lado.
+### Empresas que trabajan a nuestro lado
 
 Marcas e instituciones con las que construimos, operamos y crecemos, en Venezuela y fuera de ella. [Conoce a nuestros clientes →](https://zentrix.company/clientes/)
 
@@ -255,7 +253,7 @@ Marcas e instituciones con las que construimos, operamos y crecemos, en Venezuel
 
 Nuestros productos
 
-### Dos apps para el trabajo de cada día.
+### Dos apps para el trabajo de cada día
 
 Una para el equipo que atiende en la tienda y otra para quien vende en la calle. Las dos están en producción, las usan equipos reales todos los días y se conectan con tu sistema de gestión.
 
@@ -295,7 +293,7 @@ Para distribuidoras y equipos de venta de campo que visitan clientes, toman pedi
 
 Cómo trabajamos contigo
 
-### De tu proceso de hoy a tu equipo usándolo, paso a paso.
+### De tu proceso de hoy a tu equipo usándolo, paso a paso
 
 No te dejamos solo con una app instalada. Te acompañamos desde que entendemos cómo trabajas hasta que tu equipo la usa sin pensarlo.
 
@@ -326,7 +324,7 @@ Medimos cómo se usa y seguimos mejorando contigo.
 
 Qué es Zentrix
 
-### Tu negocio marca el objetivo. Nosotros ponemos la tecnología.
+### Tu negocio marca el objetivo. Nosotros ponemos la tecnología
 
 Nuestra misión es convertir procesos complejos en herramientas que las personas puedan usar para trabajar mejor. Queremos ser un referente latinoamericano en software e inteligencia aplicada a la operación de las empresas.
 
@@ -340,17 +338,17 @@ Nuestra misión es convertir procesos complejos en herramientas que las personas
 
 Más soluciones de Zentrix
 
-### Todo lo que podemos hacer por tu operación.
+### Todo lo que podemos hacer por tu operación
 
-Además de nuestras dos apps, te ayudamos con inteligencia aplicada, trazabilidad, logística, infraestructura, nuevos productos y la implementación de tu sistema de gestión.
+Además de nuestras dos apps, te ayudamos con inteligencia aplicada, logística, infraestructura, nuevos productos y la implementación de tu sistema de gestión.
 
-[Conectores, asistentes y agentes que ponen la información de tu empresa al servicio de cada decisión. Disponible Conocer más →](https://zentrix.company/ai/) [Del almacén a la puerta: preparación, despacho, reparto con flota propia o de terceros y cobro contra entrega, sobre tu Odoo®. Disponible Conocer más →](https://zentrix.company/logistics/) [Hospedaje, monitoreo y respaldos para que tus aplicaciones y tus datos estén siempre disponibles. Disponible Conocer más →](https://zentrix.company/cloud/) [Investigación, prototipos y validación de nuevos productos para ampliar lo que podemos ofrecerte. Investigación Conocer más →](https://zentrix.company/labs/) [Implementación y personalización de Odoo®, del diagnóstico a la adopción, y el software de nuestros productos. Disponible Conocer más →](https://zentrix.company/software/) [traza ® un producto de Documentos, productos y activos con un recorrido verificable: identificar, registrar, verificar y consultar. Tiene sitio propio. traza.technology Ir al sitio (se abre en otra pestaña)](https://traza.technology)
+[Conectores, asistentes y agentes que ponen la información de tu empresa al servicio de cada decisión. Disponible Conocer más →](https://zentrix.company/ai/) [Del almacén a la puerta: preparación, despacho, reparto con flota propia o de terceros y cobro contra entrega, sobre tu Odoo®. Disponible Conocer más →](https://zentrix.company/logistics/) [Hospedaje, monitoreo y respaldos para que tus aplicaciones y tus datos estén siempre disponibles. Disponible Conocer más →](https://zentrix.company/cloud/) [Investigación, prototipos y validación de nuevos productos para ampliar lo que podemos ofrecerte. Investigación Conocer más →](https://zentrix.company/labs/) [Implementación y personalización de Odoo®, del diagnóstico a la adopción, y el software de nuestros productos. Disponible Conocer más →](https://zentrix.company/software/)
 
-Odoo® conserva su marca y propiedad. Traza® es un producto de Zentrix®.
+Odoo® conserva su marca y propiedad.
 
 Soluciones
 
-### Y un equipo que construye contigo.
+### Y un equipo que construye contigo
 
 Implementamos Odoo® con la localización venezolana, desarrollamos software a la medida y operamos la infraestructura que lo sostiene.
 
@@ -365,7 +363,7 @@ Implementamos Odoo® con la localización venezolana, desarrollamos software a l
 
 Contacto
 
-### Cuéntanos cómo trabaja tu equipo.
+### Cuéntanos cómo trabaja tu equipo
 
 Te responde una persona, en español, en menos de un día hábil.
 
@@ -390,7 +388,7 @@ Zentrix es la nueva marca de Equinoccio (EQNIO), un equipo de ingeniería, IA y 
 
 Nosotros
 
-### Una célula de ingeniería, ahora con nombre de producto.
+### Una célula de ingeniería, ahora con nombre de producto
 
 Zentrix es la nueva marca de Equinoccio (EQNIO): el equipo de ingeniería, IA y producto que trabaja desde Isla Margarita, Venezuela, para clientes de cualquier lugar.
 
@@ -400,27 +398,27 @@ Conoce al equipo [Hablemos](https://zentrix.company/contacto/)
 
 - 01Origen
 
-### Una célula, no una agencia.
+### Una célula, no una agencia
 Equinoccio se formó alrededor de un grupo pequeño de ingenieros y operadores que ya trabajaban juntos en productos, infraestructura y agentes de IA. Los clientes que valoraban la velocidad y el criterio técnico necesitaban una sola contraparte responsable de toda la entrega, no una cadena de freelancers desconectados. Hoy ese equipo firma como Zentrix: las mismas personas, con productos propios.
 
 - 02Cómo trabajamos
 
-### Resultados, no horas.
+### Resultados, no horas
 Trabajamos con la intensidad de un equipo de producto interno y la libertad de uno distribuido. Nos comprometemos con hitos y sistemas en producción, y cuando algo no funciona lo decimos antes de que lo descubras. Te ayudamos a definir qué construir, lo documentamos en una semana y empezamos a entregar en dos. Trabajamos de forma asíncrona: las llamadas son para decidir, no para reportar.
 
 - 03Qué nos diferencia
 
-### Vendemos criterio.
+### Vendemos criterio
 Si nos pides un panel de administración, no lo recibirás antes de que entendamos por qué lo necesitas, qué decisiones se toman desde ahí y qué pasa si no existe. Esa conversación corta evita meses de retrabajo. La capa de ingeniería es pequeña a propósito, con personas que construyen y operan sistemas, no solo los escriben.
 
 - 04Dónde estamos
 
-### Desde el Caribe, sin bajar el estándar.
+### Desde el Caribe, sin bajar el estándar
 Trabajamos desde Isla Margarita, Nueva Esparta, Venezuela, por decisión. El huso UTC−4 nos alinea con todo el continente americano y nos da media jornada con Europa. Trabajamos con clientes y aliados en Estados Unidos, Europa y Latinoamérica, en remoto desde el primer día.
 
 Equipo
 
-### Las personas detrás de Zentrix.
+### Las personas detrás de Zentrix
 
 ### Lenin Acosta
 Supervisor de Desarrollo
@@ -440,7 +438,7 @@ Primer punto de contacto técnico: resuelve con criterio y escala solo lo que me
 
 ### Adrian Alves
 Backend Developer · Financial Systems
-Construye la lógica financiera que corre por debajo: APIs robustas y transacciones sin fisuras.
+Construye la lógica financiera que corre por debajo: las APIs y las transacciones.
 
 ### Celmira Genes
 Odoo Expert · Consultora
@@ -456,7 +454,7 @@ Traza el plan antes de empezar: alcance, tiempos y recursos, y mantiene la ejecu
 
 Alianzas
 
-### Con quién construimos.
+### Con quién construimos
 
 - 01
 
@@ -483,7 +481,7 @@ Documentación de Zentrix Work, Sales y Check, soporte, privacidad y términos d
 
 Recursos
 
-### Todo lo que necesitas, en un lugar.
+### Todo lo que necesitas, en un lugar
 
 Documentación, soporte, privacidad y términos de cada producto, y archivos legibles por máquina para desarrolladores y modelos de IA.
 
@@ -491,7 +489,7 @@ Ver la documentación
 
 Documentación
 
-### Aprende a usar las apps.
+### Aprende a usar las apps
 
 - [Documentación de Zentrix Work Turno, pedidos, preparación, entrega, devoluciones y ajustes, para el equipo de tienda. Abrir](https://zentrix.company/work/docs/)
 - [Documentación de Zentrix Sales Ruta, visitas, pedidos, cobranza y trabajo sin señal, para el vendedor. Abrir](https://zentrix.company/sales/docs/)
@@ -499,7 +497,7 @@ Documentación
 
 Soporte
 
-### Cuando algo no funciona.
+### Cuando algo no funciona
 
 - [Soporte de Zentrix Work Acceso, dudas frecuentes y cómo eliminar tu cuenta. Abrir](https://zentrix.company/soporte/#work)
 - [Soporte de Zentrix Sales Acceso, dudas frecuentes y cómo eliminar tu cuenta. Abrir](https://zentrix.company/soporte/#sales)
@@ -508,7 +506,7 @@ Soporte
 
 Legal
 
-### Qué hacemos con los datos, en palabras claras.
+### Qué hacemos con los datos, en palabras claras
 
 - [Privacidad de Zentrix Work Qué recoge la app, para qué y por cuánto tiempo. Abrir](https://zentrix.company/work/privacidad/)
 - [Términos de Zentrix Work Las reglas de uso de la app. Abrir](https://zentrix.company/work/terminos/)
@@ -520,7 +518,7 @@ Legal
 
 Para desarrolladores e IA
 
-### Documentación que leen las máquinas.
+### Documentación que leen las máquinas
 
 - [llms.txt Quién es Zentrix y qué hace, escrito para modelos de lenguaje. Abrir](https://zentrix.company/llms.txt)
 - [sitemap.xml Todas las páginas del sitio. Abrir](https://zentrix.company/sitemap.xml)
@@ -543,7 +541,7 @@ Zentrix AI conecta el conocimiento y los sistemas de tu empresa con agentes de I
 
 Inteligencia aplicada
 
-### La información de tu empresa, al servicio de cada decisión.
+### La información de tu empresa, al servicio de cada decisión
 
 Zentrix AI es el supercerebro empresarial: conecta el conocimiento y los sistemas de tu empresa para que puedas consultar, analizar y actuar, siempre con permisos definidos.
 
@@ -551,7 +549,7 @@ Zentrix AI es el supercerebro empresarial: conecta el conocimiento y los sistema
 
 El problema que resuelve
 
-### Lo que cambia para tu equipo.
+### Lo que cambia para tu equipo
 
 La información de tu empresa está repartida entre sistemas, documentos y personas. Cuando necesitas decidir, te toca buscarla, pedirla y juntarla a mano. Zentrix AI la conecta para que esté disponible en el momento en que la necesitas.
 
@@ -561,7 +559,7 @@ Para empresas que quieren poner su propia información al servicio del día a d�
 
 Qué ganas
 
-### Lo que Zentrix AI hace por ti.
+### Lo que Zentrix AI hace por ti
 
 - 01
 
@@ -595,7 +593,7 @@ Queda constancia de lo que se consultó y se hizo, con supervisión humana segú
 
 Casos de uso
 
-### Cuándo te sirve.
+### Cuándo te sirve
 
 - 01
 
@@ -614,7 +612,7 @@ Un agente ejecuta la tarea sobre tus sistemas, con permisos por rol y supervisi�
 
 Cómo funciona
 
-### Así funciona, paso a paso.
+### Así funciona, paso a paso
 
 Cada paso tiene un propósito claro, y juntos te dan el control.
 
@@ -653,7 +651,7 @@ Zentrix Check, la app Android de la garita: el vigilante revisa cada camión con
 
 Para la garita de seguridad · Android
 
-### La garita da fe de lo que entra y sale.
+### La garita da fe de lo que entra y sale
 
 El vigilante revisa cada camión contra lo que dice Odoo®, toma las fotos y firma con su PIN. Queda un acta que nadie puede cambiar, aunque en la garita no haya señal.
 
@@ -662,7 +660,7 @@ Cómo funciona
 
 Cómo funciona
 
-### Así sale un camión con Zentrix Check.
+### Así sale un camión con Zentrix Check
 
 La app no pregunta qué lleva el camión: lo trae del sistema de la empresa y le pide al vigilante que lo confirme con sus ojos. Seguridad da fe; no mueve inventario ni toca la contabilidad.
 
@@ -682,7 +680,7 @@ Cada paso queda con su hora, su foto y el nombre de quien lo hizo.
 
 Qué te ayuda a hacer
 
-### Todo lo que pasa por la garita, con constancia.
+### Todo lo que pasa por la garita, con constancia
 
 Pensada para el ritmo de una garita: camiones esperando, papeles en la mano y, muchas veces, sin señal.
 
@@ -718,7 +716,7 @@ Lo que hace el vigilante se guarda cifrado en el teléfono y se envía solo cuan
 
 Casos de uso
 
-### Una garita, tres momentos del día.
+### Una garita, tres momentos del día
 
 Así se ve cada uno desde el teléfono del vigilante.
 
@@ -739,7 +737,7 @@ Una herramienta, una caja, un material. No hay documento, pero queda el registro
 
 Pantalla por pantalla
 
-### Así se ve la garita en el teléfono.
+### Así se ve la garita en el teléfono
 
 Botones grandes, dibujos y frases cortas, para trabajar de pie y con prisa.
 
@@ -759,7 +757,7 @@ Capturas reales de la app, con una sede y datos de prueba. Los textos de la app 
 
 Seguridad y privacidad
 
-### Un acta que no se puede cambiar.
+### Un acta que no se puede cambiar
 
 Lo que firma el vigilante es la versión que vale. Por eso la app está hecha para que nadie pueda reescribirla después, ni siquiera desde la oficina.
 
@@ -807,7 +805,7 @@ Zentrix Cloud se ocupa del hospedaje, el monitoreo y los respaldos de tus aplica
 
 Infraestructura
 
-### Tus aplicaciones y tus datos, siempre disponibles.
+### Tus aplicaciones y tus datos, siempre disponibles
 
 Zentrix Cloud se ocupa del hospedaje, el monitoreo y los respaldos que sostienen tu operación, para que tu equipo pueda dedicarse a trabajar.
 
@@ -815,7 +813,7 @@ Zentrix Cloud se ocupa del hospedaje, el monitoreo y los respaldos que sostienen
 
 El problema que resuelve
 
-### Lo que cambia para tu equipo.
+### Lo que cambia para tu equipo
 
 Si una aplicación se cae o se pierden datos, tu operación se detiene. Mantener servidores, vigilarlos y respaldarlos exige tiempo y personas que tu equipo necesita para otras cosas.
 
@@ -825,7 +823,7 @@ Para empresas que quieren que sus aplicaciones y sus datos estén disponibles y 
 
 Qué ganas
 
-### Lo que Zentrix Cloud hace por ti.
+### Lo que Zentrix Cloud hace por ti
 
 - 01
 
@@ -849,7 +847,7 @@ Tu operación sigue en marcha.
 
 Casos de uso
 
-### Cuándo te sirve.
+### Cuándo te sirve
 
 - 01
 
@@ -868,7 +866,7 @@ Si algo falla, tu información está respaldada y tu operación sigue en marcha.
 
 Cómo funciona
 
-### Paso a paso, contigo.
+### Paso a paso, contigo
 
 Así trabajamos en Zentrix: desde entender tu operación hasta que tu equipo lo usa y seguimos mejorando.
 
@@ -912,7 +910,7 @@ En Zentrix Labs investigamos tu reto, construimos prototipos y los validamos ant
 
 Investigación
 
-### Nuevas ideas, probadas antes de llegar a tu operación.
+### Nuevas ideas, probadas antes de llegar a tu operación
 
 En Zentrix Labs investigamos y validamos nuevos productos: construimos prototipos y los probamos antes de convertirlos en herramientas para tu equipo.
 
@@ -920,7 +918,7 @@ En Zentrix Labs investigamos y validamos nuevos productos: construimos prototipo
 
 El problema que resuelve
 
-### Lo que cambia para tu equipo.
+### Lo que cambia para tu equipo
 
 Hay necesidades de tu operación que todavía no resuelve ninguna herramienta. Lanzar algo nuevo sin probarlo es arriesgado. En Zentrix Labs lo investigamos, hacemos un prototipo y lo validamos primero.
 
@@ -930,7 +928,7 @@ Para empresas con un reto que no encaja en un producto existente y que quieren e
 
 Qué ganas
 
-### Lo que Zentrix Labs hace por ti.
+### Lo que Zentrix Labs hace por ti
 
 - 01
 
@@ -954,7 +952,7 @@ Lo que se valida amplía la oferta de zentrix.
 
 Casos de uso
 
-### Cuándo te sirve.
+### Cuándo te sirve
 
 - 01
 
@@ -973,7 +971,7 @@ Lo que se valida se convierte en producto y amplía lo que Zentrix te ofrece.
 
 Cómo funciona
 
-### Paso a paso, contigo.
+### Paso a paso, contigo
 
 Así trabajamos en Zentrix: desde entender tu operación hasta que tu equipo lo usa y seguimos mejorando.
 
@@ -1017,7 +1015,7 @@ Software de logística y reparto sobre Odoo®: preparación, despacho y última 
 
 Zentrix Logistics · Logística y reparto
 
-### Del almacén a la puerta, sin perder el hilo.
+### Del almacén a la puerta, sin perder el hilo
 
 Abastecimiento, preparación, despacho, reparto, cobro y devoluciones sobre tu Odoo®, con tu equipo trabajando desde Zentrix Work. Ya mueve a diario los pedidos de GUUAO y de Grupo Leiros.
 
@@ -1025,7 +1023,7 @@ Abastecimiento, preparación, despacho, reparto, cobro y devoluciones sobre tu O
 
 El problema que resuelve
 
-### Entre el almacén y la puerta se pierde el hilo.
+### Entre el almacén y la puerta se pierde el hilo
 
 El pedido sale del sistema, pero el bulto, la guía, quién lo lleva, lo que se cobró y lo que volvió terminan en hojas de cálculo, papeles y grupos de mensajería. Cuando el cliente pregunta, nadie sabe responder con certeza.
 Zentrix Logistics mantiene todo en un solo registro de Odoo y le pide a cada paso su evidencia: el escaneo, la etiqueta, el código de retiro, la foto y el comprobante.
@@ -1036,7 +1034,7 @@ Para empresas de retail, distribución y consumo masivo que preparan, despachan 
 
 Cómo funciona
 
-### Siete pasos, un solo registro.
+### Siete pasos, un solo registro
 
 Cada paso escribe en Odoo en el momento y deja lista la siguiente tarea para quien la tiene que hacer.
 
@@ -1077,7 +1075,7 @@ Lo que no se entregó vuelve con su motivo, y lo autorizado se recibe en la tien
 
 Módulos
 
-### Todo lo que pasa entre el estante y el cliente.
+### Todo lo que pasa entre el estante y el cliente
 
 Cada módulo dice si ya está en producción o en desarrollo. No vendemos lo que todavía no existe.
 
@@ -1100,7 +1098,7 @@ En producciónQué está listo
 
 Integración
 
-### Tres capas que trabajan como una.
+### Tres capas que trabajan como una
 
 Zentrix Logistics no es otro sistema que haya que sincronizar. Vive sobre el inventario de tu Odoo y le da a tu gente en la tienda y en la calle una app hecha para su trabajo.
 
@@ -1123,7 +1121,7 @@ Productos, lotes y vencimientos, almacenes, reabastecimiento, albaranes, factura
 
 Sectores
 
-### Hecho para quien mueve producto todos los días.
+### Hecho para quien mueve producto todos los días
 
 ### Retail y pedidos a domicilio
 Tiendas que preparan los pedidos en línea y los entregan en mostrador o en la puerta.
@@ -1145,7 +1143,7 @@ Producto con lote y vencimiento, mucha rotación y cobro en la calle.
 
 Casos reales
 
-### En producción, todos los días.
+### En producción, todos los días
 
 Zentrix Logistics nace de dos operaciones reales que comparten un mismo Odoo®.
 
@@ -1166,7 +1164,7 @@ Despacha por lotes con conductor, vehículo y andén. La guía de despacho viaja
 
 Transparencia
 
-### Qué está en producción y qué está en desarrollo.
+### Qué está en producción y qué está en desarrollo
 
 Preferimos decírtelo claro desde el principio.
 
@@ -1191,7 +1189,7 @@ Preferimos decírtelo claro desde el principio.
 ### Lo que no hace
 No optimiza rutas por su cuenta: el conductor ordena sus paradas. Tampoco tiene, por ahora, una página de seguimiento para el cliente final.
 
-### Hablemos de tu operación.
+### Hablemos de tu operación
 
 Cuéntanos cómo despachas y repartes hoy, y te enseñamos cómo se vería con Zentrix Logistics sobre tu Odoo®.
 
@@ -1206,7 +1204,7 @@ Zentrix Sales, app de fuerza de ventas para Android y iPhone: ruta, visitas, ped
 
 Para tu fuerza de ventas · Android y iPhone
 
-### Los pedidos de la calle, en tu sistema el mismo día.
+### Los pedidos de la calle, en tu sistema el mismo día
 
 Zentrix Sales es la app de fuerza de ventas con la que tu equipo arma su ruta, visita a cada cliente, toma el pedido, cobra y deja constancia de todo desde el teléfono, aunque no haya señal.
 
@@ -1216,7 +1214,7 @@ Lo de hoy, a la vista.
 
 Cómo funciona
 
-### Así es el día de tu vendedor.
+### Así es el día de tu vendedor
 
 Por la mañana arma su ruta en el teléfono: ordena las paradas y quita la que hoy no toca. En cada cliente, la app lo guía paso a paso. Solo la llegada es obligatoria; lo demás lo registra si hace falta, y el borrador se guarda solo.
 
@@ -1242,7 +1240,7 @@ Si es su primer día, el [documentación para el vendedor](https://zentrix.compa
 
 Qué te ayuda a hacer
 
-### Todo lo que tu vendedor necesita, en una sola app.
+### Todo lo que tu vendedor necesita, en una sola app
 
 Y todo funciona sin señal: lo que tu equipo registra se guarda en el teléfono y sale solo cuando vuelve la conexión.
 
@@ -1288,7 +1286,7 @@ Almacenes, monedas e impuestos de cada empresa, sin mezclarse.
 
 Pantalla por pantalla
 
-### Claro para trabajar al sol. Oscuro si lo prefieres.
+### Claro para trabajar al sol. Oscuro si lo prefieres
 
 Inicio, en modo oscuro.
 
@@ -1298,7 +1296,7 @@ Capturas reales de la app, con una cuenta de prueba.
 
 Sin señal
 
-### Tu vendedor no tiene que esperar a que haya red.
+### Tu vendedor no tiene que esperar a que haya red
 
 El pedido se guarda en el teléfono y sale solo cuando vuelve la conexión. Si se reintenta, nunca se cobra dos veces. Lo que está pendiente se ve como «Por enviar», con su motivo, para que nadie se quede con la duda.
 
@@ -1310,13 +1308,13 @@ El pedido se guarda en el teléfono y sale solo cuando vuelve la conexión. Si s
 
 Tu sistema manda
 
-### Tu ERP tiene la última palabra.
+### Tu ERP tiene la última palabra
 
 Lo que el cliente firma viaja como prueba. El precio, los impuestos y el total los recalcula tu sistema al recibir el pedido, y si algo cambia, tu vendedor se entera.
 
 Integraciones
 
-### Se conecta con el sistema que ya usas.
+### Se conecta con el sistema que ya usas
 
 Zentrix Sales no es otro sistema con su propia verdad: es la forma en que la calle llega a tu ERP.
 
@@ -1350,7 +1348,7 @@ Con Odoo®, la integración es nativa y está en producción; con los demás sis
 
 Seguridad
 
-### En ese teléfono está la información de tus clientes.
+### En ese teléfono está la información de tus clientes
 
 Precios, saldos, coordenadas, fotos y firmas viajan con tu vendedor. Por eso la protegemos así:
 
@@ -1366,7 +1364,7 @@ Precios, saldos, coordenadas, fotos y firmas viajan con tu vendedor. Por eso la 
 
 Casos de uso
 
-### Para quien vende en la calle.
+### Para quien vende en la calle
 
 - 01
 
@@ -1398,7 +1396,7 @@ Consultoría Odoo, soporte y desarrollo a medida en Odoo: configuramos, integram
 
 Software empresarial · Implementación de Odoo®
 
-### Tu sistema de gestión, adaptado a cómo trabajas.
+### Tu sistema de gestión, adaptado a cómo trabajas
 
 Zentrix Software crea nuestros productos, como Zentrix Work, y se encarga de implementar y personalizar Odoo® en tu empresa: del diagnóstico a la adopción.
 
@@ -1406,7 +1404,7 @@ Zentrix Software crea nuestros productos, como Zentrix Work, y se encarga de imp
 
 El problema que resuelve
 
-### Lo que cambia para tu equipo.
+### Lo que cambia para tu equipo
 
 Un sistema de gestión solo sirve si refleja cómo trabaja de verdad tu empresa y si tu equipo lo usa. Instalarlo es lo fácil; lo difícil es configurarlo, integrarlo con lo que ya tienes y lograr que se adopte.
 
@@ -1416,7 +1414,7 @@ Para empresas de distribución, comercio, logística, servicios y gestión docum
 
 Qué ganas
 
-### Lo que Zentrix Software hace por ti.
+### Lo que Zentrix Software hace por ti
 
 - 01
 
@@ -1440,7 +1438,7 @@ Tu equipo usándolo en el día a día.
 
 Casos de uso
 
-### Cuándo te sirve.
+### Cuándo te sirve
 
 - 01
 
@@ -1459,7 +1457,7 @@ Lo integramos con tus otros sistemas y con nuestros productos, como Zentrix Work
 
 Cómo funciona
 
-### Paso a paso, contigo.
+### Paso a paso, contigo
 
 Así trabajamos en Zentrix: desde entender tu operación hasta que tu equipo lo usa y seguimos mejorando.
 
@@ -1497,62 +1495,13 @@ Te responde una persona, en español, en menos de un día hábil. Escríbenos a 
 
 ---
 
-## [Traza — Trazabilidad de documentos, productos y activos](https://zentrix.company/traza/)
-
-Traza, un producto de Zentrix: trazabilidad de documentos, productos y activos con identidad única, responsables, evidencias e historial completo.
-
-[traza ® un producto de (traza.technology, se abre en otra pestaña)](https://traza.technology)
-
-Trazabilidad
-
-### Cada objeto, con su identidad y toda su historia.
-
-Con Traza, tus documentos, productos y activos tienen un recorrido verificable: sabes de dónde vienen, por dónde pasaron, quién los movió y dónde están. Traza tiene su propio sitio.
-
-[Ir a traza.technology (se abre en otra pestaña)](https://traza.technology) [Escríbenos](mailto:hola@zentrix.company?subject=Traza%3A%20quiero%20saber%20m%C3%A1s)
-
-Qué hace
-
-### Identificar, registrar, verificar y consultar.
-
-Para empresas de distribución, comercio, logística, servicios y gestión documental que necesitan saber dónde está cada cosa y por dónde pasó. QR, códigos de barras, RFID e integraciones, según lo que necesite cada caso.
-
-- 01
-
-### Identidad única
-Cada objeto tiene su origen y su código único.
-
-- 02
-
-### Responsables claros
-Cada movimiento queda registrado con quién lo hizo.
-
-- 03
-
-### Evidencias
-Verificas la ubicación y las evidencias de cada paso.
-
-- 04
-
-### Historial completo
-Consultas toda la historia, física y digital.
-
-### Conoce Traza en su sitio.
-
-Traza es un producto de Zentrix® con identidad propia. Allí encuentras todo sobre el producto y cómo empezar.
-
-[Ir a traza.technology (se abre en otra pestaña)](https://traza.technology)
-
-
----
-
 ## [Zentrix Work — App para el equipo de tienda y reparto](https://zentrix.company/work/)
 
 Zentrix Work, la app Android del equipo de tienda: el trabajo llega al teléfono para preparar pedidos, entregar, repartir y recibir devoluciones en su turno.
 
 Para el equipo de tienda · Android
 
-### Tu turno, organizado desde el teléfono.
+### Tu turno, organizado desde el teléfono
 
 Te enciendes al llegar a la tienda y el trabajo te llega solo: pedidos para preparar, entregas y devoluciones. Cuando terminas, te apagas y tu teléfono vuelve a ser tuyo.
 
@@ -1562,7 +1511,7 @@ Te suena un pedido: lo tomas con un gesto.
 
 Cómo funciona
 
-### Así es un turno con Zentrix Work.
+### Así es un turno con Zentrix Work
 
 No tienes que estar pendiente de mensajes ni preguntar qué te toca. La app te avisa, tú decides si lo tomas y, al terminar, todo queda registrado.
 
@@ -1582,7 +1531,7 @@ Si es tu primer día, la [documentación](https://zentrix.company/work/docs/) te
 
 Qué te ayuda a hacer
 
-### Menos interrupciones, menos errores, más control.
+### Menos interrupciones, menos errores, más control
 
 Cada función está pensada para el ritmo real de una tienda: mucho movimiento, poco tiempo y el cliente esperando.
 
@@ -1618,7 +1567,7 @@ Entras una vez con tu correo y después con tu PIN o tu huella. El PIN no sale d
 
 Casos de uso
 
-### Un turno, tres tipos de trabajo.
+### Un turno, tres tipos de trabajo
 
 Al encenderte eliges qué vas a atender hoy. Así llega cada uno.
 
@@ -1639,7 +1588,7 @@ Recibes solo lo que soporte ya autorizó, así no discutes en el mostrador.
 
 Pantalla por pantalla
 
-### Así se ve un turno, de la llamada a la entrega.
+### Así se ve un turno, de la llamada a la entrega
 
 Claro para trabajar al sol, oscuro si lo prefieres.
 
@@ -1663,7 +1612,7 @@ Capturas reales de la app, con una tienda y clientes de prueba.
 
 Tu teléfono
 
-### Es tu teléfono, y lo cuidamos.
+### Es tu teléfono, y lo cuidamos
 
 La app corre en tu teléfono personal, así que gasta lo mínimo y solo trabaja mientras tú trabajas.
 
@@ -1717,7 +1666,7 @@ No vendemos horas: te damos dirección. Auditoría, hoja de ruta y decisiones de
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -1747,13 +1696,13 @@ Revisamos presupuestos y propuestas de terceros antes de que firmes.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Odoo en Venezuela Implementación con la localización del país](https://zentrix.company/soluciones/odoo-venezuela/)
 - [Desarrollo de software Apps web y móviles a la medida de tu proceso](https://zentrix.company/soluciones/desarrollo-de-software/)
@@ -1784,7 +1733,7 @@ De la idea a la pantalla: diseño, arquitectura y desarrollo en un mismo equipo,
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -1822,13 +1771,13 @@ Nuevas ideas, probadas antes de llegar a tu operación.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Odoo en Venezuela Implementación con la localización del país](https://zentrix.company/soluciones/odoo-venezuela/)
 - [Auditoría técnica Diagnóstico, arquitectura y hoja de ruta](https://zentrix.company/soluciones/auditoria-tecnica/)
@@ -1851,7 +1800,7 @@ Odoo® en Venezuela, software a la medida, auditoría técnica, infraestructura 
 
 Soluciones
 
-### Lo que hacemos por tu operación.
+### Lo que hacemos por tu operación
 
 Además de nuestros productos, nuestro equipo diseña, construye y opera sistemas a la medida: Odoo® con la localización venezolana, software, infraestructura, pagos y visión computacional.
 
@@ -1859,7 +1808,7 @@ Ver soluciones [Hablemos](https://zentrix.company/contacto/)
 
 Por necesidad
 
-### Elige lo que necesitas resolver.
+### Elige lo que necesitas resolver
 
 Seis líneas de trabajo, cada una con su página.
 
@@ -1872,7 +1821,7 @@ Seis líneas de trabajo, cada una con su página.
 
 Por sector
 
-### Hecho para cómo trabaja tu sector.
+### Hecho para cómo trabaja tu sector
 
 Lo que ya hacemos cada día, en producción.
 
@@ -1890,7 +1839,7 @@ Tus vendedores están en la calle, a veces sin señal, y la oficina necesita sab
 
 Cómo trabajamos
 
-### Paso a paso, contigo.
+### Paso a paso, contigo
 
 El mismo método en cada proyecto, de la primera conversación a la mejora continua.
 
@@ -1942,7 +1891,7 @@ Sistemas pensados para cuando se va la luz: servidores propios o en la nube, acc
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -1980,13 +1929,13 @@ Tus aplicaciones y tus datos, siempre disponibles.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Odoo en Venezuela Implementación con la localización del país](https://zentrix.company/soluciones/odoo-venezuela/)
 - [Desarrollo de software Apps web y móviles a la medida de tu proceso](https://zentrix.company/soluciones/desarrollo-de-software/)
@@ -2017,7 +1966,7 @@ Digitalizamos tu empresa desde adentro: Odoo® adaptado a la realidad fiscal y o
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -2047,7 +1996,7 @@ Capacitamos a quienes lo van a usar todos los días, y nos quedamos para acompa�
 
 La localización venezolana de Odoo
 
-### Lo que cubre, módulo a módulo.
+### Lo que cubre, módulo a módulo
 
 La usamos y la mantenemos en producción sobre Odoo 19, en empresas de distribución y comercio en Venezuela.
 
@@ -2093,7 +2042,7 @@ Prestaciones sociales, vacaciones, utilidades y liquidación según la LOTTT, el
 
 Preguntas frecuentes
 
-### Odoo en Venezuela, en claro.
+### Odoo en Venezuela, en claro
 
 ### ¿Odoo emite factura digital ante el SENIAT?
 Sí. Con la localización, Odoo transmite cada factura, nota de crédito y nota de débito a Soluciones Láser, proveedor autorizado de facturación digital, que le asigna el número de control.
@@ -2120,13 +2069,13 @@ Tu sistema de gestión, adaptado a cómo trabajas.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Desarrollo de software Apps web y móviles a la medida de tu proceso](https://zentrix.company/soluciones/desarrollo-de-software/)
 - [Auditoría técnica Diagnóstico, arquitectura y hoja de ruta](https://zentrix.company/soluciones/auditoria-tecnica/)
@@ -2157,7 +2106,7 @@ Del punto de venta físico a la transacción en línea: cajas, pasarelas de pago
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -2195,13 +2144,13 @@ Tu turno, organizado desde el teléfono.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Odoo en Venezuela Implementación con la localización del país](https://zentrix.company/soluciones/odoo-venezuela/)
 - [Desarrollo de software Apps web y móviles a la medida de tu proceso](https://zentrix.company/soluciones/desarrollo-de-software/)
@@ -2232,7 +2181,7 @@ Inteligencia artificial que cuida, no que vigila: analítica sobre tus cámaras 
 
 Qué incluye
 
-### Lo que hacemos, en concreto.
+### Lo que hacemos, en concreto
 
 - 01
 
@@ -2270,13 +2219,13 @@ La información de tu empresa, al servicio de cada decisión.
 
 Dónde trabajamos
 
-### Desde Isla Margarita, para todas partes.
+### Desde Isla Margarita, para todas partes
 
 Nuestra base está en Isla Margarita, Nueva Esparta, Venezuela. Trabajamos con empresas de Porlamar, Pampatar y el resto del país, y en remoto con clientes de Latinoamérica, Estados Unidos y Europa.
 
 Otras soluciones
 
-### Todo lo demás que podemos hacer.
+### Todo lo demás que podemos hacer
 
 - [Odoo en Venezuela Implementación con la localización del país](https://zentrix.company/soluciones/odoo-venezuela/)
 - [Desarrollo de software Apps web y móviles a la medida de tu proceso](https://zentrix.company/soluciones/desarrollo-de-software/)
@@ -2302,7 +2251,7 @@ Zentrix is the new brand of Equinoccio (EQNIO), an engineering, AI and product t
 
 About
 
-### An engineering cell, now with a product name.
+### An engineering cell, now with a product name
 
 Zentrix is the new brand of Equinoccio (EQNIO): the engineering, AI and product team working from Isla Margarita, Venezuela, for clients anywhere.
 
@@ -2312,27 +2261,27 @@ Meet the team [Let’s talk](https://zentrix.company/en/contact/)
 
 - 01Origin
 
-### A cell, not an agency.
+### A cell, not an agency
 Equinoccio formed around a small group of engineers and operators who were already working together across products, infrastructure and AI agents. Clients who valued speed and technical judgment needed one accountable counterpart for the whole delivery, not a chain of disconnected freelancers. Today that team signs as Zentrix: the same people, with products of their own.
 
 - 02How we work
 
-### Results, not hours.
+### Results, not hours
 We work with the intensity of an in-house product team and the freedom of a distributed one. We commit to milestones and systems in production, and when something doesn’t work we say so before you find out. We help you define what to build, document it in a week and start delivering in two. We work async-first: calls are for decisions, not status reports.
 
 - 03What sets us apart
 
-### We sell judgment.
+### We sell judgment
 Ask us for an admin panel and you won’t get one until we understand why you need it, which decisions are made from it and what happens if it doesn’t exist. That short conversation saves months of rework. The engineering layer stays small on purpose, with people who build and operate systems, not just write them.
 
 - 04Where we are
 
-### From the Caribbean, without lowering the bar.
+### From the Caribbean, without lowering the bar
 We operate from Isla Margarita, Nueva Esparta, Venezuela, by choice. UTC−4 overlaps with the whole American continent and gives us half a working day with Europe. We work with clients and partners in the United States, Europe and Latin America, remotely from day one.
 
 Team
 
-### The people behind Zentrix.
+### The people behind Zentrix
 
 ### Lenin Acosta
 Supervisor de Desarrollo
@@ -2352,7 +2301,7 @@ The first technical point of contact: he solves with judgment and escalates only
 
 ### Adrian Alves
 Backend Developer · Financial Systems
-Builds the financial logic running underneath: robust APIs and seamless transactions.
+Builds the financial logic running underneath: the APIs and the transactions.
 
 ### Celmira Genes
 Odoo Expert · Consultora
@@ -2368,7 +2317,7 @@ Draws up the plan before work starts (scope, timing and resources) and keeps exe
 
 Partnerships
 
-### Who we build with.
+### Who we build with
 
 - 01
 
@@ -2395,7 +2344,7 @@ Zentrix AI connects your company’s knowledge and systems to AI agents and assi
 
 Applied intelligence
 
-### Your company's knowledge, behind every decision.
+### Your company's knowledge, behind every decision
 
 Zentrix AI is your company's super-brain: it connects your company's knowledge and systems so you can look things up, analyze and act, always within defined permissions.
 
@@ -2403,7 +2352,7 @@ Zentrix AI is your company's super-brain: it connects your company's knowledge a
 
 The problem it solves
 
-### What changes for your team.
+### What changes for your team
 
 Your company's information is scattered across systems, documents and people. When you need to make a decision, you have to hunt it down, ask for it and piece it together by hand. Zentrix AI connects it so it's there the moment you need it.
 
@@ -2413,7 +2362,7 @@ For companies that want their own information working for them every day: lookin
 
 What you get
 
-### What Zentrix AI does for you.
+### What Zentrix AI does for you
 
 - 01
 
@@ -2447,7 +2396,7 @@ There is a record of what was looked up and what was done, with human oversight 
 
 Use cases
 
-### When it helps.
+### When it helps
 
 - 01
 
@@ -2466,7 +2415,7 @@ An agent carries out the task on your systems, with role-based permissions and h
 
 How it works
 
-### How it works, step by step.
+### How it works, step by step
 
 Each step has a clear purpose, and together they put you in control.
 
@@ -2822,7 +2771,7 @@ If you were taken off duty and need to keep working, go on duty again and carry 
 
 ## [Signing in — Zentrix Check documentation](https://zentrix.company/en/check/docs/entrar.html)
 
-Signing in to Zentrix Check: your company email and password the first time, the server and your site, creating your PIN, what to do if you forget it and how to sign out.
+Signing in to Zentrix Check: your company email and password the first time, the server and your site, your PIN, and what to do if you forget it.
 
 ### Signing in
 
@@ -3704,7 +3653,7 @@ Zentrix Check, the Android app for the security gate: guards check every truck a
 
 For the security gate · Android
 
-### The gate vouches for what comes in and goes out.
+### The gate vouches for what comes in and goes out
 
 The guard checks every truck against what Odoo® says, takes the photos and signs with a PIN. The result is a record nobody can change, even when the gate has no signal.
 
@@ -3713,7 +3662,7 @@ How it works
 
 How it works
 
-### How a truck leaves with Zentrix Check.
+### How a truck leaves with Zentrix Check
 
 The app doesn’t ask what the truck carries: it brings that from the company’s system and asks the guard to confirm it with their own eyes. Security vouches; it doesn’t move inventory or touch the books.
 
@@ -3733,7 +3682,7 @@ Every step is stored with its time, its photo and the name of the person who did
 
 What it helps you do
 
-### Everything that goes through the gate, on record.
+### Everything that goes through the gate, on record
 
 Built for the pace of a gate: trucks waiting, paperwork in hand and, often, no signal.
 
@@ -3769,7 +3718,7 @@ What the guard does is stored encrypted on the phone and sent automatically when
 
 Use cases
 
-### One gate, three moments of the day.
+### One gate, three moments of the day
 
 This is how each one looks from the guard’s phone.
 
@@ -3790,7 +3739,7 @@ A tool, a box, some material. There is no document, but there is a record: what 
 
 Screen by screen
 
-### This is the gate on the phone.
+### This is the gate on the phone
 
 Big buttons, pictures and short sentences, to work standing up and in a hurry.
 
@@ -3810,7 +3759,7 @@ Real screenshots of the app, with a test site and test data. The app is in Spani
 
 Security and privacy
 
-### A record that cannot be changed.
+### A record that cannot be changed
 
 What the guard signs is the version that counts. That is why the app is built so nobody can rewrite it later, not even from the office.
 
@@ -4114,7 +4063,7 @@ Zentrix Cloud takes care of hosting, monitoring and backups for your apps and da
 
 Infrastructure
 
-### Your apps and your data, always available.
+### Your apps and your data, always available
 
 Zentrix Cloud takes care of the hosting, monitoring and backups that keep your operation running, so your team can focus on the work.
 
@@ -4122,7 +4071,7 @@ Zentrix Cloud takes care of the hosting, monitoring and backups that keep your o
 
 The problem it solves
 
-### What changes for your team.
+### What changes for your team
 
 If an app goes down or data gets lost, your operation stops. Maintaining, monitoring and backing up servers takes time and people your team needs for other things.
 
@@ -4132,7 +4081,7 @@ For companies that want their apps and data available and backed up, without hav
 
 What you get
 
-### What Zentrix Cloud does for you.
+### What Zentrix Cloud does for you
 
 - 01
 
@@ -4156,7 +4105,7 @@ Your operation keeps running.
 
 Use cases
 
-### When it helps.
+### When it helps
 
 - 01
 
@@ -4175,7 +4124,7 @@ If something fails, your information is backed up and your operation keeps runni
 
 How it works
 
-### Step by step, with you.
+### Step by step, with you
 
 This is how we work at Zentrix: from understanding your operation to your team using it day to day, and we keep improving from there.
 
@@ -4219,7 +4168,7 @@ Write to hola@zentrix.company for projects and demos, soporte@zentrix.company fo
 
 Contact
 
-### A conversation, not a form.
+### A conversation, not a form
 
 Write to us about a project, a demo or a question. A person from the team replies within one business day, in Spanish or English.
 
@@ -4244,7 +4193,7 @@ For interviews, articles and brand material.
 
 Channels
 
-### Pick how you’d like to reach us.
+### Pick how you’d like to reach us
 
 A real person replies, in Spanish or English, within one business day.
 
@@ -4286,7 +4235,7 @@ Grupo Leiros and GUUAO run on Zentrix apps every day, in stores, on the street a
 
 Customers
 
-### Real operations, every day.
+### Real operations, every day
 
 Our apps were born inside distribution and retail operations in Venezuela, and that’s where they work every day: in stores, on the street and in the office.
 
@@ -4294,7 +4243,7 @@ See the cases [Let’s talk](https://zentrix.company/en/contact/)
 
 Case studies
 
-### Where Zentrix works.
+### Where Zentrix works
 
 Two companies, the same goal: knowing what happens in the operation and acting in time.
 
@@ -4315,7 +4264,7 @@ GUUAO LLC publishes Zentrix Work and Zentrix Sales on the app stores. Zentrix Wo
 
 Partners and allies
 
-### Companies that work alongside us.
+### Companies that work alongside us
 
 Brands and institutions we build, operate and grow with, in Venezuela and beyond.
 
@@ -4376,7 +4325,7 @@ Technology to work better: apps for your store team and field sales force, Odoo�
 
 Software + intelligence + operations
 
-### Technology to work better.
+### Technology to work better
 
 At Zentrix, we turn your company's processes into simple tools: apps your team uses in the store and out in the field, connected to your management system, so you know what's happening and can decide in time.
 
@@ -4385,9 +4334,9 @@ Let's talk
 
 The Zentrix family
 
-### The parent brand signs. The surname identifies.
+### The parent brand signs. The surname identifies
 
-Every Zentrix solution carries its own monogram: two lowercase letters and the bar with the z's diagonal cut. That's how you recognize each product on your phone, in the office, and out in the field. Traza, a Zentrix® product with its own website, keeps its own symbol.
+Every Zentrix solution carries its own monogram: two lowercase letters and the bar with the z's diagonal cut. That's how you recognize each product on your phone, in the office, and out in the field.
 
 See all solutions
 
@@ -4407,20 +4356,18 @@ See all solutions
 
 - [Zentrix Software](https://zentrix.company/en/software/)
 
-- [Traza ® (opens in a new tab) a Zentrix® product](https://traza.technology)
-
 Zentrix by the numbers
 
-### What's already up and running.
+### What's already up and running
 
 - 2apps in production: Zentrix Work and Zentrix Sales
-- 9products in the suite: Zentrix Work, Sales, Check, AI, Logistics, Cloud, Labs, Software and Traza
+- 8products in the suite: Zentrix Work, Sales, Check, AI, Logistics, Cloud, Labs and Software
 - 12management systems we connect Zentrix Sales to
 - 5steps, from understanding your process to improving it with you
 
 Partners and allies
 
-### Companies that work alongside us.
+### Companies that work alongside us
 
 Brands and institutions we build, operate and grow with, in Venezuela and beyond. [Meet our customers →](https://zentrix.company/en/customers/)
 
@@ -4453,7 +4400,7 @@ Brands and institutions we build, operate and grow with, in Venezuela and beyond
 
 Our products
 
-### Two apps for everyday work.
+### Two apps for everyday work
 
 One for the team serving customers in the store, and one for the people selling in the field. Both are in production, real teams use them every day, and they connect to your management system.
 
@@ -4493,7 +4440,7 @@ For distributors and field sales teams who visit customers, take orders, and col
 
 How we work with you
 
-### From how you work today to your team using it, step by step.
+### From how you work today to your team using it, step by step
 
 We don't just install an app and leave you on your own. We're with you from the moment we learn how you work until your team uses it without thinking twice.
 
@@ -4524,7 +4471,7 @@ We measure how it's used and keep improving it with you.
 
 What Zentrix is
 
-### Your business sets the goal. We bring the technology.
+### Your business sets the goal. We bring the technology
 
 Our mission is to turn complex processes into tools people can use to work better. We want to be a Latin American leader in software and intelligence applied to how companies operate.
 
@@ -4538,17 +4485,17 @@ Our mission is to turn complex processes into tools people can use to work bette
 
 More Zentrix solutions
 
-### Everything we can do for your operation.
+### Everything we can do for your operation
 
-Beyond our two apps, we help you with applied intelligence, traceability, logistics, infrastructure, new products, and implementing your management system.
+Beyond our two apps, we help you with applied intelligence, logistics, infrastructure, new products, and implementing your management system.
 
-[Connectors, assistants, and agents that put your company's information to work behind every decision. Available Learn more →](https://zentrix.company/en/ai/) [From the warehouse to the door: picking, dispatch, delivery with your own fleet or a third party and cash on delivery, on top of your Odoo®. Available Learn more →](https://zentrix.company/en/logistics/) [Hosting, monitoring, and backups so your applications and your data are always available. Available Learn more →](https://zentrix.company/en/cloud/) [Research, prototyping, and validation of new products to expand what we can offer you. Research Learn more →](https://zentrix.company/en/labs/) [Odoo® implementation and customization, from assessment to adoption, plus the software behind our products. Available Learn more →](https://zentrix.company/en/software/) [traza ® a product of Documents, products, and assets with a verifiable trail: identify, record, verify, and look up. It has its own website. traza.technology Visit the site (opens in a new tab)](https://traza.technology)
+[Connectors, assistants, and agents that put your company's information to work behind every decision. Available Learn more →](https://zentrix.company/en/ai/) [From the warehouse to the door: picking, dispatch, delivery with your own fleet or a third party and cash on delivery, on top of your Odoo®. Available Learn more →](https://zentrix.company/en/logistics/) [Hosting, monitoring, and backups so your applications and your data are always available. Available Learn more →](https://zentrix.company/en/cloud/) [Research, prototyping, and validation of new products to expand what we can offer you. Research Learn more →](https://zentrix.company/en/labs/) [Odoo® implementation and customization, from assessment to adoption, plus the software behind our products. Available Learn more →](https://zentrix.company/en/software/)
 
-Odoo® remains the property of its owner. Traza® is a Zentrix® product.
+Odoo® remains the property of its owner.
 
 Solutions
 
-### And a team that builds with you.
+### And a team that builds with you
 
 We implement Odoo® with Venezuelan localization, build custom software and run the infrastructure behind it.
 
@@ -4563,7 +4510,7 @@ We implement Odoo® with Venezuelan localization, build custom software and run 
 
 Contact
 
-### Tell us how your team works.
+### Tell us how your team works
 
 A real person replies, in Spanish or English, within one business day.
 
@@ -4588,7 +4535,7 @@ Zentrix Labs researches, prototypes and validates new products to expand what we
 
 Research
 
-### New ideas, tested before they reach your operation.
+### New ideas, tested before they reach your operation
 
 At Zentrix Labs, we research and validate new products: we build prototypes and test them before turning them into tools for your team.
 
@@ -4596,7 +4543,7 @@ At Zentrix Labs, we research and validate new products: we build prototypes and 
 
 The problem it solves
 
-### What changes for your team.
+### What changes for your team
 
 Some of your operation’s needs aren’t solved by any tool yet. Launching something new without testing it is risky. At Zentrix Labs, we research it, build a prototype, and validate it first.
 
@@ -4606,7 +4553,7 @@ For companies with a challenge that doesn’t fit an existing product, and who w
 
 What you get
 
-### What Zentrix Labs does for you.
+### What Zentrix Labs does for you
 
 - 01
 
@@ -4630,7 +4577,7 @@ What gets validated expands what Zentrix offers.
 
 Use cases
 
-### When it helps.
+### When it helps
 
 - 01
 
@@ -4649,7 +4596,7 @@ What gets validated becomes a product and expands what Zentrix offers you.
 
 How it works
 
-### Step by step, with you.
+### Step by step, with you
 
 This is how we work at Zentrix: from understanding your operation to your team using it every day, and we keep improving from there.
 
@@ -4693,7 +4640,7 @@ The privacy policies and terms of Zentrix Work and Zentrix Sales, plus the priva
 
 Legal
 
-### Privacy and terms.
+### Privacy and terms
 
 Each app has its own privacy policy and terms, because each one handles different data. Here they all are, plus the one for this website.
 
@@ -4731,7 +4678,7 @@ Logistics and delivery software on Odoo®: picking, dispatch and last-mile deliv
 
 Zentrix Logistics · Logistics and delivery
 
-### From the warehouse to the door, without losing track.
+### From the warehouse to the door, without losing track
 
 Replenishment, picking, dispatch, delivery, cash on delivery and returns on top of your Odoo®, with your team working from Zentrix Work. It already moves GUUAO’s and Grupo Leiros’s orders every day.
 
@@ -4739,7 +4686,7 @@ Replenishment, picking, dispatch, delivery, cash on delivery and returns on top 
 
 The problem it solves
 
-### Between the warehouse and the door, things get lost.
+### Between the warehouse and the door, things get lost
 
 The order leaves the system, but the parcels, the dispatch note, who carries it, what was collected and what came back end up in spreadsheets, paper and chat groups. When the customer asks, nobody can answer for sure.
 Zentrix Logistics keeps everything in a single Odoo record and asks every step for its proof: the scan, the label, the pickup code, the photo and the receipt.
@@ -4750,7 +4697,7 @@ For retail, distribution and consumer goods companies that pick, dispatch and de
 
 How it works
 
-### Seven steps, one record.
+### Seven steps, one record
 
 Every step writes to Odoo as it happens and hands the next task to whoever has to do it.
 
@@ -4791,7 +4738,7 @@ What wasn’t delivered comes back with a reason, and authorized returns are rec
 
 Modules
 
-### Everything that happens between the shelf and the customer.
+### Everything that happens between the shelf and the customer
 
 Every module says whether it is in production or in development. We don’t sell what doesn’t exist yet.
 
@@ -4814,7 +4761,7 @@ In productionWhat’s ready
 
 Integration
 
-### Three layers that work as one.
+### Three layers that work as one
 
 Zentrix Logistics isn’t another system to sync. It lives on top of your Odoo inventory and gives your people in store and on the road an app built for their job.
 
@@ -4837,7 +4784,7 @@ Products, lots and expiry dates, warehouses, replenishment, transfers, invoices 
 
 Industries
 
-### Built for companies that move product every day.
+### Built for companies that move product every day
 
 ### Retail and home delivery
 Stores that pick online orders and hand them over at the counter or at the door.
@@ -4859,7 +4806,7 @@ Products with lots and expiry dates, high turnover and cash collected on the roa
 
 Real cases
 
-### In production, every day.
+### In production, every day
 
 Zentrix Logistics comes from two real operations that share the same Odoo®.
 
@@ -4880,7 +4827,7 @@ It dispatches in batches with driver, vehicle and dock. The dispatch note follow
 
 Transparency
 
-### What’s in production and what’s in development.
+### What’s in production and what’s in development
 
 We’d rather be clear from the start.
 
@@ -4905,7 +4852,7 @@ We’d rather be clear from the start.
 ### What it doesn’t do
 It doesn’t optimize routes on its own: drivers order their stops. And, for now, there is no tracking page for the end customer.
 
-### Let’s talk about your operation.
+### Let’s talk about your operation
 
 Tell us how you dispatch and deliver today, and we’ll show you how it would look with Zentrix Logistics on your Odoo®.
 
@@ -4926,7 +4873,7 @@ This page is about the zentrix.company website. The apps have their own policies
 
 ### Cookies and analytics
 
-What we measure. If you accept, the site counts visits to learn which pages help and which do not: the page you open (without the address parameters, except utm_ campaign ones), the product or section, the language, language changes and clicks on contact, email, WhatsApp, app store and Traza links (only the destination). We do not measure what you type in forms, nor your name, email or phone.
+What we measure. If you accept, the site counts visits to learn which pages help and which do not: the page you open (without the address parameters, except utm_ campaign ones), the product or section, the language, language changes and clicks on contact, email, WhatsApp and app store links (only the destination). We do not measure what you type in forms, nor your name, email or phone.
 
 With what. With Google Analytics (GA4), from Google LLC, in the analytics account of GUUAO LLC, the entity that publishes the Zentrix apps; the receiving servers are in the United States. Google Analytics also receives technical data about the browser and device and an approximate location (country or city); it does not store the IP address. The cookies are _ga and _ga_H0HG8XPTES, last up to two years, and the data is kept for the period set in Google Analytics, which does not exceed 14 months.
 
@@ -4945,7 +4892,7 @@ Zentrix Work and Zentrix Sales documentation, support pages, privacy policies an
 
 Resources
 
-### Everything you need, in one place.
+### Everything you need, in one place
 
 Documentation, support, privacy and terms for every product, plus machine-readable files for developers and AI models.
 
@@ -4953,7 +4900,7 @@ See the documentation
 
 Documentation
 
-### Learn to use the apps.
+### Learn to use the apps
 
 - [Zentrix Work documentation Shifts, orders, picking, delivery, returns and settings, for store teams. Open](https://zentrix.company/en/work/docs/)
 - [Zentrix Sales documentation Route, visits, orders, collections and working offline, for field reps. Open](https://zentrix.company/en/sales/docs/)
@@ -4961,7 +4908,7 @@ Documentation
 
 Support
 
-### When something doesn’t work.
+### When something doesn’t work
 
 - [Zentrix Work support Access, common questions and how to delete your account. Open](https://zentrix.company/en/support/#work)
 - [Zentrix Sales support Access, common questions and how to delete your account. Open](https://zentrix.company/en/support/#sales)
@@ -4970,7 +4917,7 @@ Support
 
 Legal
 
-### What we do with data, in plain words.
+### What we do with data, in plain words
 
 - [Zentrix Work privacy What the app collects, why and for how long. Open](https://zentrix.company/en/work/privacy/)
 - [Zentrix Work terms The rules for using the app. Open](https://zentrix.company/en/work/terms/)
@@ -4982,7 +4929,7 @@ Legal
 
 For developers and AI
 
-### Machine-readable documentation.
+### Machine-readable documentation
 
 - [llms.txt Who Zentrix is and what it does, written for language models. Open](https://zentrix.company/llms.txt)
 - [sitemap.xml Every page on the site, in both languages. Open](https://zentrix.company/sitemap.xml)
@@ -5487,7 +5434,7 @@ What it is Who sees it
 
 Message Everyone following the document at the office.
 
-Internal note 🔒 Only you and anyone you mention. It shows in amber with a padlock.
+Internal note Only you and anyone you mention. It shows in amber with a padlock.
 
 The amber notes nobody wrote — «Orden de venta creado» (Sales order created) — are added by the system on its own, to keep the document’s history.
 
@@ -5547,7 +5494,7 @@ In Perfil › Cuenta › «Cambiar PIN» (Profile › Account › Change PIN). I
 
 Because a visit has to be able to say where it happened. What’s needed is granting the permission, not a GPS fix: you’ll still be able to sell inside a warehouse.
 
-### I said “Don’t allow” and now it won’t ask again.
+### I said “Don’t allow” and now it won’t ask again
 
 Android doesn’t ask a third time. Tap «Abrir los ajustes» (Open settings) in the notice and grant the permission there; when you come back, the notice disappears by itself.
 
@@ -5559,7 +5506,7 @@ Prices are the ones in effect the day the order enters the system, not the day y
 
 Yes. The app never stops an order because of credit: the warning is there so you request approval right away, with the «Pedir autorización» (Request approval) button, while the customer is in front of you. At the office the order stays «Retenido» (On hold) until it’s approved. It’s explained in [the visit](https://zentrix.company/en/sales/docs/visita.html#limite-de-credito).
 
-### A screen came up asking me to update.
+### A screen came up asking me to update
 
 The office can tell you about a new version without waiting for the app store to offer it. There are two kinds, and they aren’t the same:
 
@@ -5571,11 +5518,11 @@ What you’ve already entered is NOT lost, not even with that screen showing. An
 
 The button takes you to the right app store for your phone. If it can’t open it, the app tells you: search for “Zentrix Sales” by hand.
 
-### I’m not getting alerts.
+### I’m not getting alerts
 
 It’s almost always the phone being on silent. If that’s it, the Home screen tells you, with a button to fix it. Also check that Zentrix Sales is allowed to show notifications.
 
-### I switched companies and the catalog has no prices.
+### I switched companies and the catalog has no prices
 
 That company’s price list hasn’t been downloaded yet. Get online for a moment and tap «Sincronizar ahora» (Sync now): it fixes itself.
 
@@ -5591,7 +5538,7 @@ On the sign-in screen, «Manejar cuentas» (Manage accounts). There you can remo
 
 No. Amber means “some of your items are waiting” or “there’s no signal,” and on the road that’s normal. Only worry if it’s red. It’s explained in [Working offline](https://zentrix.company/en/sales/docs/sin-internet.html#el-punto).
 
-### The camera won’t open and I can’t take the visit photo.
+### The camera won’t open and I can’t take the visit photo
 
 The photo isn’t required: you can close the visit without it. The order, the stock count and the signature are saved anyway.
 
@@ -5908,7 +5855,7 @@ The «Hoy» block says «Visitas cerradas» (Closed visits): it only counts the 
 
 Your company’s current sales material: bundles, discounts and coupons. It’s your counter display — you open it in front of the customer to know what to offer them.
 
-⚠️ It doesn’t apply anything to the order. The actual price still comes from the customer’s price list in the Order step; this screen is for information only. Without a signal it shows the last thing that was downloaded, always with the date.
+It doesn’t apply anything to the order. The actual price still comes from the customer’s price list in the Order step; this screen is for information only. Without a signal it shows the last thing that was downloaded, always with the date.
 
 ### Stock adjustment
 
@@ -6363,7 +6310,7 @@ Zentrix Sales is the field sales app for Android and iPhone: route, orders, coll
 
 Field sales · Android and iPhone
 
-### The orders from the street, in your ERP the same day.
+### The orders from the street, in your ERP the same day
 
 The app your field sales team uses to build its route, take the order, collect payment and leave proof of every visit. With a signal or without one.
 
@@ -6373,7 +6320,7 @@ Today, at a glance.
 
 What it does
 
-### The rep's whole day, in a single app.
+### The rep's whole day, in a single app
 
 And all of it works with no signal.
 
@@ -6439,15 +6386,15 @@ Prices, stock and tax.
 
 The visit
 
-### Eight steps, only one of them required.
+### Eight steps, only one of them required
 
 Arrival. The rest is recorded if it is needed, and the draft saves itself. The photo is not required: if the camera fails, the visit still closes. Check-in does not wait for GPS.
 
-### The order does not wait for the network.
+### The order does not wait for the network
 
 It is saved on the phone and goes out by itself when the connection returns. Retrying never charges twice. Anything pending shows as “To send”, with its reason.
 
-### Your ERP has the last word.
+### Your ERP has the last word
 
 What the customer signs travels as proof. Price, tax and total are recalculated by your system when the order arrives. With Odoo® 17, 18 and 19 the integration is native and in production; with the rest, built to fit your operation.
 
@@ -6469,7 +6416,7 @@ What the customer signs travels as proof. Price, tax and total are recalculated 
 
 Security
 
-### That phone holds what every customer owes.
+### That phone holds what every customer owes
 
 - Encrypted local database, one per rep.
 
@@ -6481,13 +6428,13 @@ Security
 
 Your ERP has the last word
 
-### Price, tax and total are recalculated by your system.
+### Price, tax and total are recalculated by your system
 
 What the customer signs travels as proof. With Odoo® 17, 18 and 19 the integration is native and in production; with the rest, built to fit your operation.
 
 Use cases
 
-### For the people who sell on the street.
+### For the people who sell on the street
 
 - 01
 
@@ -7091,7 +7038,7 @@ Odoo consulting, support and custom development: we configure, integrate and mai
 
 Business software · Odoo® implementation
 
-### Your management system, shaped around how you work.
+### Your management system, shaped around how you work
 
 Zentrix Software builds our products, like Zentrix Work, and implements and customizes Odoo® for your company: from assessment to adoption.
 
@@ -7099,7 +7046,7 @@ Zentrix Software builds our products, like Zentrix Work, and implements and cust
 
 The problem it solves
 
-### What changes for your team.
+### What changes for your team
 
 A management system only works if it reflects how your company really works, and if your team uses it. Installing it is the easy part. The hard part is configuring it, connecting it to what you already have, and getting people to adopt it.
 
@@ -7109,7 +7056,7 @@ For distribution, retail, logistics, services, and document management companies
 
 What you get
 
-### What Zentrix Software does for you.
+### What Zentrix Software does for you
 
 - 01
 
@@ -7133,7 +7080,7 @@ Your team using it day to day.
 
 Use cases
 
-### When it helps.
+### When it helps
 
 - 01
 
@@ -7152,7 +7099,7 @@ We integrate it with your other systems and with our products, like Zentrix Work
 
 How it works
 
-### Step by step, with you.
+### Step by step, with you
 
 This is how we work at Zentrix: from understanding your operation to your team using it every day, and we keep improving from there.
 
@@ -7204,7 +7151,7 @@ AI that looks after people rather than watching them: analytics on your cameras 
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7242,13 +7189,13 @@ Your company’s information, serving every decision.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Odoo in Venezuela Implementation with Venezuelan localization](https://zentrix.company/en/solutions/odoo-venezuela/)
 - [Software development Web and mobile apps built around your process](https://zentrix.company/en/solutions/software-development/)
@@ -7279,7 +7226,7 @@ Systems designed for when the power goes out: your own servers or the cloud, Zer
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7317,13 +7264,13 @@ Your applications and your data, always available.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Odoo in Venezuela Implementation with Venezuelan localization](https://zentrix.company/en/solutions/odoo-venezuela/)
 - [Software development Web and mobile apps built around your process](https://zentrix.company/en/solutions/software-development/)
@@ -7346,7 +7293,7 @@ Odoo® with Venezuelan localization, custom software, technical audits, high-ava
 
 Solutions
 
-### What we do for your operation.
+### What we do for your operation
 
 Beyond our products, our team designs, builds and runs systems made to measure: Odoo® with Venezuelan localization, software, infrastructure, payments and computer vision.
 
@@ -7354,7 +7301,7 @@ See solutions [Let’s talk](https://zentrix.company/en/contact/)
 
 By need
 
-### Pick what you need to solve.
+### Pick what you need to solve
 
 Six lines of work, each with its own page.
 
@@ -7367,7 +7314,7 @@ Six lines of work, each with its own page.
 
 By industry
 
-### Built for how your industry works.
+### Built for how your industry works
 
 What we already run every day, in production.
 
@@ -7385,7 +7332,7 @@ Your reps are out in the field, sometimes without signal, and the office needs t
 
 How we work
 
-### Step by step, with you.
+### Step by step, with you
 
 The same method for every project, from the first conversation to continuous improvement.
 
@@ -7437,7 +7384,7 @@ We digitize your company from the inside: Odoo® adapted to Venezuela’s tax an
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7467,7 +7414,7 @@ We train the people who will use it every day, and we stay to support them.
 
 Venezuelan Odoo localization
 
-### What it covers, module by module.
+### What it covers, module by module
 
 We run and maintain it in production on Odoo 19, at distribution and retail companies in Venezuela.
 
@@ -7513,7 +7460,7 @@ Severance, vacations, profit sharing and settlements under the LOTTT labor law, 
 
 Frequently asked questions
 
-### Odoo in Venezuela, plainly.
+### Odoo in Venezuela, plainly
 
 ### Does Odoo issue SENIAT digital invoices?
 Yes. With the localization, Odoo sends every invoice, credit note and debit note to Soluciones Láser, an authorized digital-invoicing provider, which assigns the control number.
@@ -7540,13 +7487,13 @@ Your management system, adapted to how you work.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Software development Web and mobile apps built around your process](https://zentrix.company/en/solutions/software-development/)
 - [Technical audit Diagnosis, architecture and roadmap](https://zentrix.company/en/solutions/technical-audit/)
@@ -7577,7 +7524,7 @@ From the physical point of sale to the online transaction: tills, payment gatewa
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7615,13 +7562,13 @@ Your shift, organized from your phone.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Odoo in Venezuela Implementation with Venezuelan localization](https://zentrix.company/en/solutions/odoo-venezuela/)
 - [Software development Web and mobile apps built around your process](https://zentrix.company/en/solutions/software-development/)
@@ -7652,7 +7599,7 @@ From idea to screen: design, architecture and development in one team, with no c
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7690,13 +7637,13 @@ New ideas, tested before they reach your operation.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Odoo in Venezuela Implementation with Venezuelan localization](https://zentrix.company/en/solutions/odoo-venezuela/)
 - [Technical audit Diagnosis, architecture and roadmap](https://zentrix.company/en/solutions/technical-audit/)
@@ -7727,7 +7674,7 @@ We don’t sell hours; we give you direction. An audit, a roadmap and technology
 
 What’s included
 
-### What we do, concretely.
+### What we do, concretely
 
 - 01
 
@@ -7757,13 +7704,13 @@ We review third-party quotes and proposals before you sign.
 
 Where we work
 
-### From Isla Margarita, for everywhere.
+### From Isla Margarita, for everywhere
 
 Our base is on Isla Margarita, Nueva Esparta, Venezuela. We work with companies across the country, and remotely with clients in Latin America, the United States and Europe.
 
 Other solutions
 
-### Everything else we can do.
+### Everything else we can do
 
 - [Odoo in Venezuela Implementation with Venezuelan localization](https://zentrix.company/en/solutions/odoo-venezuela/)
 - [Software development Web and mobile apps built around your process](https://zentrix.company/en/solutions/software-development/)
@@ -7802,7 +7749,6 @@ Search the site Search
 - Cloud
 - Labs
 - Software
-- [Traza (opens in a new tab)](https://traza.technology)
 
 Delete your account: Zentrix Work · Delete your account: Zentrix Sales · Delete your account: Zentrix Check
 
@@ -7982,7 +7928,7 @@ Documents
 
 The rest of the suite
 
-### No published app yet.
+### No published app yet
 
 These products have no app to install: we run them as a project with your team. For any question, write to us from the contact page.
 
@@ -8006,62 +7952,11 @@ Research. [Zentrix Labs →](https://zentrix.company/en/labs/)
 Odoo® implementation. [Zentrix Software →](https://zentrix.company/en/software/)
 [Write to us](https://zentrix.company/en/contact/?motivo=soporte&producto=software#motivo)
 
-[Traza (opens in a new tab)](https://traza.technology) — It has its own site and support at traza.technology.
-
 ### Can’t find what you’re looking for?
 
 A person replies, in Spanish or English, within one business day. If it is about an app, tell us which one and the email you sign in with.
 
 [soporte@zentrix.company](mailto:soporte@zentrix.company?subject=Support%20%E2%80%94%20Zentrix) [WhatsApp +58 412-346 9712](https://wa.me/584123469712) [Every way to reach us](https://zentrix.company/en/contact/)
-
-
----
-
-## [Traza — Traceability for documents, products and assets](https://zentrix.company/en/traza/)
-
-Traza gives your documents, products and assets a verifiable journey: where they came from, where they went, who moved them and where they are now.
-
-[traza ® a product of (traza.technology, opens in a new tab)](https://traza.technology)
-
-Traceability
-
-### Every object, with its identity and its full history.
-
-With Traza, your documents, products, and assets have a verifiable trail: you know where they came from, where they've been, who moved them, and where they are now. Traza has its own website.
-
-[Go to traza.technology (opens in a new tab)](https://traza.technology) [Write to us](mailto:hola@zentrix.company?subject=Traza%3A%20I%27d%20like%20to%20learn%20more)
-
-What it does
-
-### Identify, record, verify, and look up.
-
-For distribution, retail, logistics, services, and document management companies that need to know where everything is and where it's been. QR codes, barcodes, RFID, and integrations, depending on what each case needs.
-
-- 01
-
-### Unique identity
-Every object has its origin and its own unique code.
-
-- 02
-
-### Clear accountability
-Every movement is recorded along with who made it.
-
-- 03
-
-### Evidence
-You verify the location and the evidence for every step.
-
-- 04
-
-### Complete history
-You see the whole history, physical and digital.
-
-### Discover Traza on its own site.
-
-Traza is a Zentrix® product with its own identity. There you'll find everything about the product and how to get started.
-
-[Go to traza.technology (opens in a new tab)](https://traza.technology)
 
 
 ---
@@ -8966,7 +8861,7 @@ Zentrix Work, the Android app for store teams: work lands on the phone to pick o
 
 For store teams · Android
 
-### Your shift, organized from your phone.
+### Your shift, organized from your phone
 
 Clock in when you get to the store and the work comes to you: orders to pick, deliveries and returns. When you're done, clock out and your phone is yours again.
 
@@ -8976,7 +8871,7 @@ An order rings. Swipe to take it.
 
 How it works
 
-### A shift with Zentrix Work.
+### A shift with Zentrix Work
 
 No more watching for messages or asking what's next. The app lets you know, you decide whether to take it, and when you're done, everything is on record.
 
@@ -8996,7 +8891,7 @@ If it's your first day, the [documentation](https://zentrix.company/en/work/docs
 
 What it helps you do
 
-### Fewer interruptions, fewer mistakes, more control.
+### Fewer interruptions, fewer mistakes, more control
 
 Every feature is built for the real pace of a store: lots of movement, little time and a customer waiting.
 
@@ -9032,7 +8927,7 @@ Sign in once with your email, then with your PIN or fingerprint. Your PIN never 
 
 Use cases
 
-### One shift, three kinds of work.
+### One shift, three kinds of work
 
 When you clock in, you choose what you'll handle today. Here's how each one comes in.
 
@@ -9053,7 +8948,7 @@ You only take back what support has already approved, so there's no arguing at t
 
 Screen by screen
 
-### A shift, from the call to the handover.
+### A shift, from the call to the handover
 
 Light for working in the sun, dark if you prefer.
 
@@ -9077,7 +8972,7 @@ Real screenshots of the app (in Spanish), with a test store and test customers.
 
 Your phone
 
-### It's your phone, and we treat it that way.
+### It's your phone, and we treat it that way
 
 The app runs on your personal phone, so it uses as little as possible and only works while you do.
 
@@ -10759,7 +10654,7 @@ Qué es Quién lo ve
 
 Mensaje Todos los que siguen el documento en la oficina.
 
-Nota interna 🔒 Sólo tú y quien menciones. Se ve en ámbar y con un candado.
+Nota interna Sólo tú y quien menciones. Se ve en ámbar y con un candado.
 
 Las notas que ves en ámbar sin que nadie las escribiera —«Orden de venta creado»— las pone el sistema solo, para dejar la historia del documento.
 
@@ -10819,7 +10714,7 @@ En Perfil › Cuenta › «Cambiar PIN». Te pide el actual primero. Si no lo re
 
 Porque una visita tiene que poder decir dónde se hizo. Lo que hace falta es darle el permiso, no que el GPS agarre: adentro de un galpón vas a poder vender igual.
 
-### Le dije «No permitir» y ahora no me vuelve a preguntar.
+### Le dije «No permitir» y ahora no me vuelve a preguntar
 
 Android no pregunta una tercera vez. Toca «Abrir los ajustes» en el aviso y dale el permiso ahí; al volver, el aviso desaparece solo.
 
@@ -10831,7 +10726,7 @@ Los precios son los del día en que el pedido entra al sistema, no los del día 
 
 Sí. La aplicación nunca frena un pedido por el crédito: el aviso es para que pidas la autorización ya, con el botón «Pedir autorización», mientras tienes al cliente enfrente. En la oficina el pedido queda «Retenido» hasta que lo aprueben. Está contado en [la visita](https://zentrix.company/sales/docs/visita.html#limite-de-credito).
 
-### Me salió una pantalla que me pide actualizar.
+### Me salió una pantalla que me pide actualizar
 
 La oficina puede avisarte de una versión nueva sin esperar a que la tienda te la ofrezca. Hay dos formas y no son lo mismo:
 
@@ -10843,11 +10738,11 @@ Lo que ya cargaste NO se pierde, ni siquiera con la pantalla puesta. Los pedidos
 
 El botón te lleva a la tienda que le toca a tu teléfono. Si no logra abrirla, te lo dice: búscala a mano como «Zentrix Sales».
 
-### No me llegan los avisos.
+### No me llegan los avisos
 
 Casi siempre es el teléfono en silencio. Si es eso, el Inicio te lo dice con un botón para arreglarlo. Revisa también que Zentrix Sales tenga permitido mostrar notificaciones.
 
-### Cambié de empresa y el catálogo aparece sin precios.
+### Cambié de empresa y el catálogo aparece sin precios
 
 Falta bajar la tarifa de esa empresa. Conéctate un momento y dale a «Sincronizar ahora»: se arregla solo.
 
@@ -10863,7 +10758,7 @@ En la pantalla de entrada, «Manejar cuentas». Ahí puedes quitarla de la lista
 
 No. Ámbar es «hay cosas tuyas esperando» o «no hay señal», y en la calle eso es lo normal. Preocúpate solo si está rojo. Está explicado en [Trabajar sin internet](https://zentrix.company/sales/docs/sin-internet.html#el-punto).
 
-### La cámara no abre y no puedo tomar la foto de la visita.
+### La cámara no abre y no puedo tomar la foto de la visita
 
 La foto no es obligatoria: puedes cerrar la visita sin ella. El pedido, el inventario y la firma se guardan igual.
 
@@ -11180,7 +11075,7 @@ El bloque «Hoy» dice «Visitas cerradas»: cuenta sólo las que ya completaste
 
 El material de venta vigente de tu empresa: combos, descuentos y cupones. Es tu mostrador — lo abres delante del cliente para saber qué ofrecerle.
 
-⚠️ No aplica nada al pedido. El precio real sigue saliendo de la tarifa del cliente en el paso Pedido; esta pantalla sólo informa. Sin señal muestra lo último que se bajó, siempre con la fecha.
+No aplica nada al pedido. El precio real sigue saliendo de la tarifa del cliente en el paso Pedido; esta pantalla sólo informa. Sin señal muestra lo último que se bajó, siempre con la fecha.
 
 ### Ajuste de stock
 
@@ -13096,7 +12991,7 @@ Las políticas de privacidad y los términos de Zentrix Work y Zentrix Sales, y 
 
 Legal
 
-### Privacidad y términos.
+### Privacidad y términos
 
 Cada app tiene su propia política de privacidad y sus términos, porque cada una trata datos distintos. Aquí están todas, y la del sitio web.
 
@@ -13138,7 +13033,7 @@ Esta página trata del sitio zentrix.company. Las apps tienen su propia polític
 
 ### Cookies y analítica
 
-Qué medimos. Si lo aceptas, el sitio cuenta las visitas para saber qué páginas sirven y cuáles no: la página que abres (sin los parámetros de la dirección, salvo los de campaña utm_), el producto o la sección, el idioma, el cambio de idioma y los clics en los enlaces de contacto, correo, WhatsApp, las tiendas de apps y Traza (solo el destino). No medimos lo que escribes en los formularios ni tu nombre, tu correo o tu teléfono.
+Qué medimos. Si lo aceptas, el sitio cuenta las visitas para saber qué páginas sirven y cuáles no: la página que abres (sin los parámetros de la dirección, salvo los de campaña utm_), el producto o la sección, el idioma, el cambio de idioma y los clics en los enlaces de contacto, correo, WhatsApp y las tiendas de apps (solo el destino). No medimos lo que escribes en los formularios ni tu nombre, tu correo o tu teléfono.
 
 Con qué. Con Google Analytics (GA4), de Google LLC, en la cuenta de analítica de GUUAO LLC, la entidad que publica las apps de Zentrix; los servidores de recepción están en Estados Unidos. Google Analytics recibe además datos técnicos del navegador y del dispositivo y una ubicación aproximada (país o ciudad); no guarda la dirección IP. Las cookies son _ga y _ga_H0HG8XPTES, duran hasta dos años, y los datos se conservan según el plazo configurado en Google Analytics, que no supera los 14 meses.
 
@@ -13715,7 +13610,6 @@ Buscar en el sitio Buscar
 - Cloud
 - Labs
 - Software
-- [Traza (se abre en otra pestaña)](https://traza.technology)
 
 Eliminar tu cuenta: Zentrix Work · Eliminar tu cuenta: Zentrix Sales · Eliminar tu cuenta: Zentrix Check
 
@@ -13896,7 +13790,7 @@ Documentos
 
 Resto de la suite
 
-### Sin app publicada todavía.
+### Sin app publicada todavía
 
 Estos productos no tienen app que instalar: se trabajan como proyecto con tu equipo. Para cualquier duda, escríbenos desde contacto.
 
@@ -13919,8 +13813,6 @@ Investigación. [Zentrix Labs →](https://zentrix.company/labs/)
 ### Zentrix Software
 Implementación de Odoo®. [Zentrix Software →](https://zentrix.company/software/)
 [Escribir](https://zentrix.company/contacto/?motivo=soporte&producto=software#motivo)
-
-[Traza (se abre en otra pestaña)](https://traza.technology) — Tiene sitio y soporte propios en traza.technology.
 
 ### ¿No encuentras lo que buscas?
 

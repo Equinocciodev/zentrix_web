@@ -35,12 +35,11 @@ PRODUCTOS = {
     'cloud': 'Zentrix Cloud',
     'labs': 'Zentrix Labs',
     'software': 'Zentrix Software',
-    'traza': 'Traza',
 }
 LEGAL = {'privacidad', 'terminos', 'soporte', 'privacy', 'terms', 'support', 'legal'}
 SOLUCIONES = {'soluciones', 'solutions'}
 # Prefijos que nunca se indexan (rutas relativas a la raíz del sitio).
-FUERA = ('eqnio/', 'logistica/', 'pagefind/', 'buscador/', 'herramientas/',
+FUERA = ('eqnio/', 'logistica/', 'traza/', 'en/traza/', 'pagefind/', 'buscador/', 'herramientas/',
          'node_modules/', '.github/', '.git/')
 FUERA_ARCHIVOS = {'404.html', 'en/404.html'}
 
@@ -108,7 +107,7 @@ def anotar(texto, producto, tipo, portada):
     # Un filtro por elemento: Pagefind no separa «a:x, b:y» en dos filtros.
     extra = f'\n<span hidden data-pagefind-filter="tipo:{tipo}"></span>'
     if portada:
-        # El nombre del producto, con peso alto, para que «Logistics» o «Traza»
+        # El nombre del producto, con peso alto, para que «Logistics» o «Cloud»
         # traigan primero su portada. No se ve: solo lo lee el indexador.
         extra += f'\n<p hidden data-pagefind-weight="10">{html.escape(producto)}</p>'
     ini, fin = m.span()

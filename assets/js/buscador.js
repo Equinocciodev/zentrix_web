@@ -24,7 +24,7 @@
     'Zentrix Check': M + 'check_icono.svg',
     'Zentrix AI': M + 'ai_icono.svg', 'Zentrix Logistics': M + 'logistica_icono.svg',
     'Zentrix Cloud': M + 'cloud_icono.svg', 'Zentrix Labs': M + 'labs_icono.svg',
-    'Zentrix Software': M + 'software_icono.svg', 'Traza': '/assets/img/logos/traza/traza_icono-64.webp',
+    'Zentrix Software': M + 'software_icono.svg',
     'Zentrix': '/favicon.svg'
   };
   var TX = {
@@ -63,7 +63,6 @@
     ['Zentrix Cloud', 'Infrastructure', 'Zentrix Cloud', ['/en/cloud/', '/cloud/'], 'cloud hosting infrastructure'],
     ['Zentrix Labs', 'Research', 'Zentrix Labs', ['/en/labs/', '/labs/'], 'labs research'],
     ['Zentrix Software', 'Custom software', 'Zentrix Software', ['/en/software/', '/software/'], 'software development odoo'],
-    ['Traza', 'traza.technology', 'Traza', ['https://traza.technology'], 'traza traceability'],
     ['Zentrix Sales documentation', 'Documentation', 'Zentrix Sales', ['/en/sales/docs/', '/sales/docs/'], 'documentation docs manual help guide sales'],
     ['Zentrix Work documentation', 'Documentation', 'Zentrix Work', ['/en/work/docs/', '/work/docs/'], 'documentation docs manual help guide work'],
     ['Support', 'Zentrix Sales', 'Zentrix Sales', ['/en/sales/support/', '/sales/en/support.html'], 'support help delete account'],
@@ -80,7 +79,6 @@
     ['Zentrix Cloud', 'Infraestructura', 'Zentrix Cloud', ['/cloud/'], 'cloud nube hospedaje infraestructura servidores'],
     ['Zentrix Labs', 'Investigación', 'Zentrix Labs', ['/labs/'], 'labs laboratorio investigación'],
     ['Zentrix Software', 'Software a la medida', 'Zentrix Software', ['/software/'], 'software desarrollo odoo'],
-    ['Traza', 'traza.technology', 'Traza', ['https://traza.technology'], 'traza trazabilidad'],
     ['Documentación de Zentrix Sales', 'Documentación', 'Zentrix Sales', ['/sales/docs/'], 'documentación documentacion manual ayuda guía docs sales ventas'],
     ['Documentación de Zentrix Work', 'Documentación', 'Zentrix Work', ['/work/docs/'], 'documentación documentacion manual ayuda guía docs work'],
     ['Cobrarle a un cliente', 'Documentación de Zentrix Sales', 'Zentrix Sales', ['/sales/docs/cobrar.html'], 'cobrar cobro cobranza pago'],

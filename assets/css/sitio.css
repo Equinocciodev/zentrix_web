@@ -365,7 +365,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .menu-productos__lista a span { font-size: .8125rem; color: var(--texto-2); font-weight: 400; }
 .menu-productos__lista a[aria-current="page"] b { color: var(--azul); }
 
-/* Firmas de producto (monograma + zentrix® + apellido) y wordmarks de traza y logística */
+/* Firmas de producto (monograma + zentrix® + apellido) y wordmarks de logística */
 .firma { display: block; align-self: flex-start; height: 36px; width: auto; max-width: 100%; }
 .heroe-producto__marca .firma { height: 40px; }
 .wordmark { display: inline-flex; align-items: flex-end; gap: 8px; line-height: 1; color: var(--negro); }
@@ -373,8 +373,6 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .wordmark__producto { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; color: var(--azul); transform: translateY(-1px); }
 .wordmark--negativo { color: var(--blanco); }
 .wordmark--negativo .wordmark__producto { color: var(--lima); }
-.wordmark--traza { font-weight: 700; font-size: 2rem; letter-spacing: -0.03em; }
-.wordmark--traza sup { font-size: .4em; font-weight: 500; }
 .heroe-producto__marca { margin-bottom: 32px; }
 .heroe-producto__marca .wordmark img { height: 32px; }
 .heroe-producto__marca .wordmark__producto { font-size: 1.625rem; }
@@ -386,7 +384,6 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .etiqueta--pronto { background: var(--lima); color: var(--negro); font-weight: 700; }
 .oscuro .producto--oscuro { color: var(--blanco); text-decoration: none; }
 .menu-productos__lista { justify-content: stretch !important; grid-template-columns: 1fr; text-align: left; }
-.wordmark--traza { align-items: flex-start; gap: 2px; } .wordmark--traza sup { margin-top: .2em; }
 
 /* =====================================================================
    Rediseño 2026-10: movimiento, suite de monogramas e ilustraciones.
@@ -600,13 +597,12 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .heroe--lima .heroe-producto__arte .motivo { color: var(--negro); opacity: 1; }
 .heroe--lima .etiqueta--pronto { background: var(--negro); color: var(--lima); }
 
-/* traza: endoso */
+/* endoso */
 .endoso { display: inline-flex; align-items: center; gap: 8px; font-size: .875rem; color: var(--texto-osc-2); margin-top: 8px; }
 .endoso img { height: 14px; width: auto; }
 .marca-asociada { display: flex; align-items: center; gap: 14px; }
 .marca-asociada__icono { flex: none; width: 40px; height: 40px; border-radius: 22%; }
 .marca-asociada__texto { display: grid; gap: 2px; }
-.marca-asociada .wordmark--traza { font-size: 1.75rem; }
 .marca-asociada .endoso { margin-top: 0; font-size: .8125rem; }
 .marca-asociada .endoso img { height: 12px; }
 .heroe-producto__marca .marca-asociada__icono { width: 56px; height: 56px; }

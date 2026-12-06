@@ -6,8 +6,6 @@ import html
 
 DOMINIO = 'https://zentrix.company'
 MONO = '/assets/img/logos/monogramas'
-TRAZA_URL = 'https://traza.technology'
-TRAZA_ICONO = '/assets/img/logos/traza/traza_icono-64.webp'
 
 # ── Pares de rutas español ↔ inglés ─────────────────────────────────────────
 SOLUCIONES = [
@@ -39,7 +37,6 @@ PARES = [
     ('/cloud/', '/en/cloud/'),
     ('/labs/', '/en/labs/'),
     ('/software/', '/en/software/'),
-    ('/traza/', '/en/traza/'),
     ('/soluciones/', '/en/solutions/'),
     *[(f'/soluciones/{es}/', f'/en/solutions/{en}/') for _, es, en, _ in SOLUCIONES],
     ('/clientes/', '/en/customers/'),
@@ -107,7 +104,6 @@ PRODUCTOS = [
     ('cloud', '/cloud/', 'Zentrix Cloud', 'Infraestructura', 'Infrastructure'),
     ('labs', '/labs/', 'Zentrix Labs', 'Investigación', 'Research'),
     ('software', '/software/', 'Zentrix Software', 'Implementación de Odoo®', 'Odoo® implementation'),
-    ('traza', TRAZA_URL, 'Traza', 'Un producto de Zentrix®', 'A Zentrix® product'),
 ]
 
 # Nombres y líneas de las soluciones (menú, pie, tarjetas)

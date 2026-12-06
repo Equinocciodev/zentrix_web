@@ -27,12 +27,12 @@ CABECERA = """# Zentrix
 
 Datos clave:
 - Productos en producción: Zentrix Work (app Android del equipo de tienda) y Zentrix Sales (app de fuerza de ventas para Android y iPhone, integración nativa con Odoo® 17, 18 y 19).
-- Divisiones: Zentrix AI, Zentrix Logistics (próximamente), Zentrix Cloud, Zentrix Labs y Zentrix Software (implementación de Odoo®). Traza es un producto de Zentrix con sitio propio: [traza.technology](https://traza.technology)
+- Divisiones: Zentrix AI, Zentrix Logistics (próximamente), Zentrix Cloud, Zentrix Labs y Zentrix Software (implementación de Odoo®).
 - Contacto: [hola@zentrix.company](mailto:hola@zentrix.company) (general y Zentrix Sales), [soporte@zentrix.company](mailto:soporte@zentrix.company) (soporte y Zentrix Work), teléfono y [WhatsApp +58 412-346 9712](https://wa.me/584123469712). Responde una persona, en español, en menos de un día hábil.
-- La marca se escribe «Zentrix», «Zentrix Work», «Zentrix Sales», «Zentrix AI», «Zentrix Logistics», «Zentrix Cloud», «Zentrix Labs», «Zentrix Software» y «Traza».
+- La marca se escribe «Zentrix», «Zentrix Work», «Zentrix Sales», «Zentrix AI», «Zentrix Logistics», «Zentrix Cloud», «Zentrix Labs» y «Zentrix Software».
 """
 
-PRODUCTOS = ('/work/', '/sales/', '/check/', '/ai/', '/logistics/', '/cloud/', '/labs/', '/software/', '/traza/')
+PRODUCTOS = ('/work/', '/sales/', '/check/', '/ai/', '/logistics/', '/cloud/', '/labs/', '/software/')
 GRUPOS = [
     ('Zentrix', lambda r: r in ('/', '/nosotros/', '/clientes/', '/contacto/', '/recursos/')),
     ('Productos', lambda r: r in PRODUCTOS),

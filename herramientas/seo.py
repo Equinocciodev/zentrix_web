@@ -36,7 +36,6 @@ _TIENDAS = json.loads((RAIZ / 'herramientas' / 'productos.json').read_text(encod
 PLAY_WORK = _TIENDAS['work']['play']
 PLAY_SALES = _TIENDAS['sales']['play']
 APPSTORE_SALES = _TIENDAS['sales']['appstore']
-TRAZA_URL = 'https://traza.technology'
 # Redes sociales oficiales (herramientas/redes.json): solo las que tienen URL. Las usan el pie
 # (generar.py) y el sameAs de la Organization. No se inventan perfiles.
 NOMBRES_REDES = {'linkedin': 'LinkedIn', 'instagram': 'Instagram', 'x': 'X', 'youtube': 'YouTube', 'facebook': 'Facebook'}
@@ -85,10 +84,6 @@ PAGINAS = {
                    'Zentrix Software — Consultoría, soporte y desarrollo en Odoo',
                    'Consultoría Odoo, soporte y desarrollo a medida en Odoo: configuramos, integramos y mantenemos '
                    'tu sistema, y lo conectamos con Zentrix Work y Zentrix Sales.'),
-    '/traza/': ('trazabilidad de documentos, productos y activos',
-                'Traza — Trazabilidad de documentos, productos y activos',
-                'Traza, un producto de Zentrix: trazabilidad de documentos, productos y activos con '
-                'identidad única, responsables, evidencias e historial completo.'),
     # Estructura: soluciones, clientes, recursos, nosotros y contacto
     '/soluciones/': ('soluciones de software para empresas',
                      'Soluciones — Odoo, software e infraestructura | Zentrix', None),
@@ -277,9 +272,6 @@ PAGINAS.update({
     '/en/software/': ('Odoo consulting',
         'Zentrix Software — Odoo consulting, support and development',
         'Odoo consulting, support and custom development: we configure, integrate and maintain your Odoo® system, and connect it with Zentrix Work and Zentrix Sales.'),
-    '/en/traza/': ('product traceability',
-        'Traza — Traceability for documents, products and assets',
-        'Traza gives your documents, products and assets a verifiable journey: where they came from, where they went, who moved them and where they are now.'),
     '/en/solutions/': ('software solutions Venezuela',
         'Solutions — Odoo®, software and infrastructure | Zentrix',
         'Odoo® with Venezuelan localization, custom software, technical audits, high-availability infrastructure, payments and computer vision, by the Zentrix team.'),
@@ -359,7 +351,6 @@ SERVICIOS = {
     '/labs/': ('Zentrix Labs', 'Investigación, prototipos y validación de productos'),
     '/logistics/': ('Zentrix Logistics', 'Software de logística y reparto: despacho y última milla'),
     '/software/': ('Zentrix Software', 'Implementación y personalización de Odoo'),
-    '/traza/': ('Traza', 'Trazabilidad de documentos, productos y activos'),
 }
 
 
@@ -408,7 +399,7 @@ def organizacion():
         'email': 'hola@zentrix.company',
         'telephone': '+58-412-346-9712',
         'address': direccion(),
-        'sameAs': [u for _, _, u in REDES] + [TRAZA_URL, PLAY_WORK, PLAY_SALES, APPSTORE_SALES],
+        'sameAs': [u for _, _, u in REDES] + [PLAY_WORK, PLAY_SALES, APPSTORE_SALES],
         'contactPoint': [
             {'@type': 'ContactPoint', 'contactType': 'sales', 'email': 'hola@zentrix.company',
              'telephone': '+58-412-346-9712', 'url': 'https://wa.me/584123469712',
@@ -520,8 +511,6 @@ def jsonld(ruta, titulo, descripcion, cuerpo, lang):
                     'description': descripcion, 'url': url, 'provider': org_ref()}  # Service no tiene inLanguage
         if plantilla in ('/software/', '/soluciones/odoo-venezuela/', '/solutions/odoo-venezuela/'):
             servicio['areaServed'] = ['Venezuela', 'Latinoamérica']
-        if plantilla == '/traza/':
-            servicio['sameAs'] = [TRAZA_URL]
         if plantilla == '/logistics/':
             # El servicio se presta con un software: la capa logística sobre Odoo® y la app Zentrix Work.
             servicio['areaServed'] = ['Venezuela', 'Latinoamérica'] if lang == 'es' else ['Venezuela', 'Latin America']

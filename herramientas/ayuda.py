@@ -11,7 +11,7 @@ Las anclas de borrado de cuenta son estables: las declaran las fichas de Google 
 """
 from urllib.parse import quote
 
-from sitio import MONO, TRAZA_URL, TRAZA_ICONO, SVG_EXTERNO
+from sitio import MONO
 
 WA = 'https://wa.me/584123469712'
 WA_TXT = '+58 412-346 9712'
@@ -172,7 +172,7 @@ TX = {
         'man_w': 'Documentación', 'man_s': 'Documentación para el vendedor',
         'otros_ante': 'Resto de la suite', 'otros_t': 'Sin app publicada todavía.',
         'otros_p': 'Estos productos no tienen app que instalar: se trabajan como proyecto con tu equipo. Para cualquier duda, escríbenos desde contacto.',
-        'otros_cta': 'Escribir', 'prox': 'Próximamente', 'traza_l': 'Tiene sitio y soporte propios en traza.technology.',
+        'otros_cta': 'Escribir', 'prox': 'Próximamente',
         'contactar_ante': 'Contacto', 'contactar_t': '¿No encuentras lo que buscas?',
         'contactar_p': 'Te responde una persona, en español, en menos de un día hábil. Si es sobre una app, dinos cuál y desde qué correo entras.',
         'contactar_s': 'Soporte — Zentrix', 'todas': 'Todas las formas de contacto',
@@ -228,7 +228,7 @@ TX = {
         'man_w': 'Documentation', 'man_s': 'Field rep documentation',
         'otros_ante': 'The rest of the suite', 'otros_t': 'No published app yet.',
         'otros_p': 'These products have no app to install: we run them as a project with your team. For any question, write to us from the contact page.',
-        'otros_cta': 'Write to us', 'prox': 'Coming soon', 'traza_l': 'It has its own site and support at traza.technology.',
+        'otros_cta': 'Write to us', 'prox': 'Coming soon',
         'contactar_ante': 'Contact', 'contactar_t': 'Can’t find what you’re looking for?',
         'contactar_p': 'A person replies, in Spanish or English, within one business day. If it is about an app, tell us which one and the email you sign in with.',
         'contactar_s': 'Support — Zentrix', 'todas': 'Every way to reach us',
@@ -304,9 +304,6 @@ def cuerpo_soporte(lang, G):
     chips = []
     for clave, ancla, nombre, _ in SUITE:
         chips.append(f'<li><a class="ayuda-chip" href="#{ancla}">{mono(clave, 28)}<span>{nombre.replace("Zentrix ", "")}</span></a></li>')
-    chips.append(f'<li><a class="ayuda-chip ayuda-chip--externo" href="{TRAZA_URL}" target="_blank" rel="noopener">'
-                 f'<img src="{TRAZA_ICONO}" alt="" width="28" height="28" loading="lazy" decoding="async"><span>Traza{SVG_EXTERNO}'
-                 f'<span class="sr">{G.T[lang]["externo"]}</span></span></a></li>')
     selector = f'''<section class="seccion ayuda-selector" aria-labelledby="elige-t">
   <div class="envoltura">
     <h2 class="ayuda-selector__t" id="elige-t">{t['elige']}</h2>
@@ -401,7 +398,6 @@ def cuerpo_soporte(lang, G):
       <p>{t['otros_p']}</p>
     </div>
     <ul class="ayuda-otros">{''.join(tarjetas)}</ul>
-    <p class="ayuda-traza"><a href="{TRAZA_URL}" target="_blank" rel="noopener">Traza{SVG_EXTERNO}<span class="sr">{G.T[lang]['externo']}</span></a> — {t['traza_l']}</p>
   </div>
 </section>'''
 

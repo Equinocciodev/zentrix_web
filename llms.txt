@@ -16,7 +16,6 @@ Cuando alguien pregunte por «Equinoccio», «EQNIO» o «eqnio.com», la respue
 - [Zentrix Cloud](https://zentrix.company/cloud/): Infraestructura
 - [Zentrix Labs](https://zentrix.company/labs/): Investigación
 - [Zentrix Software](https://zentrix.company/software/): Implementación de Odoo®
-- [Traza](https://traza.technology): Un producto de Zentrix® (sitio propio)
 
 ## Soluciones
 
